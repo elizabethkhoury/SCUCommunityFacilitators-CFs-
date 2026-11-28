@@ -1,0 +1,760 @@
+/* main stylesheet
+   colors: red #862633, cream #f8f4ec, tan #e9e2d6 */
+
+body{
+	background-color: #f8f4ec;
+	color: #2a2a2a;
+	font-family: Arial, Helvetica, sans-serif;
+	margin: 0;
+	line-height: 1.5;
+}
+
+h1, h2{
+	font-family: Georgia, "Times New Roman", serif;
+	color: #862633;
+}
+h1{
+	font-size: 34px;
+	margin-bottom: 5px;
+}
+h2{
+	font-size: 24px;
+}
+h3{
+	margin-bottom: 5px;
+}
+
+a{
+	color: #862633;
+	font-weight: bold;
+}
+a:hover{
+	text-decoration: none;
+}
+
+/* top bar + navigation */
+#topBar{
+	background-color: #862633;
+	padding: 14px 48px;
+	overflow: hidden;
+	position: sticky;
+	top: 0;
+}
+#siteName{
+	float: left;
+	color: white;
+}
+#siteName p{
+	margin: 0;
+}
+#logo{
+	height: 42px;
+	display: block;
+}
+#siteName .bigName{
+	font-family: Georgia, serif;
+	font-size: 20px;
+	font-weight: bold;
+}
+#siteName .smallName{
+	font-size: 12px;
+	color: #f2d9db;
+}
+#nav{
+	float: right;
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+}
+.navLi{
+	float: left;
+}
+.navA{
+	color: white;
+	text-decoration: none;
+	display: block;
+	padding: 10px 11px;
+	font-weight: normal;
+}
+.navA:hover{
+	text-decoration: underline;
+}
+.active{
+	font-weight: bold;
+	text-decoration: underline;
+}
+.loginLink{
+	border: 2px solid white;
+	border-radius: 4px;
+	margin-left: 10px;
+	padding: 8px 14px;
+}
+#topNote{
+	float: right;
+	color: #f2d9db;
+	margin-top: 12px;
+}
+#topNote a{
+	color: white;
+}
+
+/* page content */
+.content{
+	padding: 20px 48px 50px 48px;
+	min-height: 880px;
+}
+.subtitle{
+	color: #6b6b6b;
+	font-size: 17px;
+	margin-top: 0;
+}
+
+/* boxes */
+.box{
+	background-color: white;
+	border: 1px solid #cfc6b8;
+	border-radius: 8px;
+	padding: 20px;
+	box-sizing: border-box;
+}
+.tanBox{
+	background-color: #e9e2d6;
+	border-radius: 8px;
+	padding: 20px;
+	box-sizing: border-box;
+}
+
+/* rows */
+.row{
+	display: flex;
+	gap: 20px;
+	margin-bottom: 20px;
+}
+.row .box, .row .tanBox{
+	flex: 1;
+}
+
+.button{
+	display: inline-block;
+	background-color: #862633;
+	color: white;
+	padding: 10px 18px;
+	border-radius: 4px;
+	text-decoration: none;
+	border: 2px solid #862633;
+	font-size: 15px;
+	font-weight: bold;
+	cursor: pointer;
+}
+.button:hover{
+	background-color: #6b1e29;
+}
+.outlineButton{
+	background-color: white;
+	color: #862633;
+}
+.outlineButton:hover{
+	background-color: #f8f4ec;
+}
+
+/* gray placeholder */
+.placeholder{
+	background-color: #dbd6ce;
+	color: #6b6b6b;
+	text-align: center;
+	border-radius: 6px;
+}
+
+hr{
+	border: none;
+	border-top: 1px solid #cfc6b8;
+}
+
+/* home */
+#welcome{
+	overflow: hidden;
+	margin-bottom: 30px;
+}
+#welcomeText{
+	float: left;
+	width: 45%;
+	padding-top: 40px;
+}
+#welcomeText p{
+	font-size: 18px;
+}
+#welcomePhoto{
+	float: right;
+	width: 50%;
+	border-radius: 6px;
+}
+
+/* meet the cfs */
+#meetTop{
+	overflow: hidden;
+	margin-bottom: 30px;
+}
+#meetIntro{
+	float: left;
+	width: 55%;
+	padding-top: 30px;
+}
+#teamPhoto{
+	float: right;
+	width: 420px;
+	border-radius: 8px;
+}
+#meetLayout{
+	display: flex;
+	gap: 30px;
+}
+#cfList{
+	flex: 1;
+}
+#cfList h2{
+	margin: 0 0 12px 0;
+	line-height: 36px;
+}
+.cfRow{
+	display: flex;
+	flex-wrap: wrap;
+	gap: 20px;
+	margin-bottom: 10px;
+}
+.cfCard{
+	width: 31%;
+	text-align: center;
+}
+.cfCard img{
+	width: 110px;
+	height: 110px;
+	border-radius: 50%;
+}
+.cfCard h3{
+	margin: 8px 0 2px 0;
+}
+.cfCard p{
+	margin: 2px 0;
+	font-size: 14px;
+}
+.cfCard .info{
+	color: #6b6b6b;
+}
+#sidebar{
+	width: 300px;
+	margin-top: 48px;
+}
+#sidebar .box{
+	margin-bottom: 16px;
+}
+#sidebar h3{
+	color: #862633;
+	font-size: 15px;
+}
+#sidebar p, #sidebar li{
+	font-size: 14px;
+}
+.redBorder{
+	border: 2px solid #862633;
+}
+.phone{
+	color: #862633;
+	font-size: 20px;
+	font-weight: bold;
+	margin: 0;
+}
+select{
+	padding: 8px;
+	font-size: 15px;
+	width: 240px;
+}
+
+/* who do i call? */
+.callBox h2{
+	font-family: Arial, Helvetica, sans-serif;
+	color: #2a2a2a;
+	font-size: 22px;
+	margin: 4px 0;
+}
+.callBox .label{
+	font-size: 12px;
+	font-weight: bold;
+	color: #6b6b6b;
+	margin: 0;
+}
+.callBox .how{
+	color: #862633;
+	font-weight: bold;
+	font-size: 17px;
+	margin: 0 0 10px 0;
+}
+.callBox ul{
+	padding-left: 20px;
+}
+.emergency{
+	background-color: #862633;
+	color: white;
+	border: none;
+}
+.emergency h2, .emergency .how, .emergency a{
+	color: white;
+}
+.emergency .label{
+	color: #f2d9db;
+}
+
+table{
+	width: 100%;
+	border-collapse: collapse;
+	background-color: white;
+	border: 1px solid #cfc6b8;
+}
+th, td{
+	text-align: left;
+	padding: 14px 20px;
+	border-bottom: 1px solid #cfc6b8;
+}
+th{
+	background-color: #e9e2d6;
+	color: #6b6b6b;
+	font-size: 13px;
+}
+
+/* events */
+.eventCard{
+	width: 31%;
+	padding: 0;
+	overflow: hidden;
+}
+.eventCard .placeholder{
+	height: 150px;
+	line-height: 150px;
+	border-radius: 0;
+}
+.eventCard .eventInfo{
+	padding: 14px 18px;
+}
+.eventCard p{
+	margin: 3px 0;
+}
+.date{
+	color: #862633;
+	font-size: 13px;
+	font-weight: bold;
+}
+.small{
+	color: #6b6b6b;
+	font-size: 14px;
+}
+#eventList{
+	display: flex;
+	flex-wrap: wrap;
+	gap: 20px;
+	margin-bottom: 30px;
+}
+.dashed{
+	border: 2px dashed #862633;
+	border-radius: 8px;
+	padding: 16px 20px;
+}
+
+/* resources */
+.steps li{
+	margin-bottom: 8px;
+}
+
+/* cf login */
+form label{
+	display: block;
+	font-weight: bold;
+	margin-top: 12px;
+	font-size: 14px;
+}
+input[type="text"], input[type="email"], input[type="password"], input[type="date"], input[type="time"], textarea{
+	width: 95%;
+	padding: 8px;
+	font-size: 15px;
+	border: 1px solid #cfc6b8;
+	border-radius: 4px;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.error{
+	color: #862633;
+	font-weight: bold;
+}
+#manageSection{
+	display: none;
+}
+
+/* footer */
+footer{
+	background-color: #e9e2d6;
+	padding: 20px 48px;
+	overflow: hidden;
+}
+footer p{
+	margin: 0;
+}
+.footerLeft{
+	float: left;
+}
+.footerRight{
+	float: right;
+	color: #6b6b6b;
+	padding-top: 10px;
+}
+.footerName{
+	font-family: Georgia, serif;
+	font-weight: bold;
+	color: #862633;
+}
+
+/* phone links */
+a[href^="tel:"]{
+	white-space: nowrap;
+}
+
+/* log in + sign up */
+#loginRow{
+	align-items: center;
+	padding: 40px 0;
+}
+#loginIntro{
+	flex: 1;
+}
+.bigText{
+	font-size: 18px;
+}
+.checks li{
+	margin-bottom: 6px;
+}
+#loginPhoto{
+	height: 240px;
+	line-height: 240px;
+	margin-top: 20px;
+}
+#loginBox{
+	width: 420px;
+	flex: none;
+}
+#loginBox h1{
+	margin-top: 0;
+}
+.fullButton{
+	width: 100%;
+	text-align: center;
+	box-sizing: border-box;
+}
+#sideNotes{
+	width: 380px;
+}
+
+/* all halls */
+.bigPlaceholder{
+	height: 280px;
+	line-height: 280px;
+}
+#hallGrid{
+	display: flex;
+	flex-wrap: wrap;
+	gap: 16px;
+	margin-bottom: 20px;
+}
+.hallCard{
+	width: 18.5%;
+	padding: 0 0 14px 0;
+	overflow: hidden;
+}
+.hallPhoto{
+	position: relative;
+	height: 120px;
+	line-height: 120px;
+	border-radius: 0;
+	overflow: hidden;
+}
+.hallPhoto img{
+	width: 100%;
+	height: 120px;
+	object-fit: cover;
+}
+.hallCard h3{
+	margin: 12px 14px 2px 14px;
+}
+.hallCard a{
+	margin: 0 14px;
+	display: block;
+}
+.tag{
+	position: absolute;
+	top: 10px;
+	left: 10px;
+	margin: 0;
+	line-height: normal;
+	background-color: #862633;
+	color: white;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 3px 10px;
+	border-radius: 12px;
+}
+
+/* leadership */
+.leaderCard{
+	display: flex;
+	gap: 24px;
+	align-items: center;
+}
+.leaderCard img{
+	width: 150px;
+	height: 150px;
+	border-radius: 50%;
+}
+.leaderCard h2{
+	color: #2a2a2a;
+	margin: 0;
+}
+.role{
+	color: #862633;
+	font-weight: bold;
+	margin: 4px 0;
+}
+
+/* events with flyers */
+.upcomingCard{
+	display: flex;
+	gap: 20px;
+}
+.upcomingCard img{
+	width: 200px;
+	border-radius: 4px;
+}
+.upcomingCard h3{
+	font-size: 22px;
+	margin: 6px 0;
+}
+.upcomingCard p{
+	margin: 4px 0;
+}
+#pastList{
+	display: flex;
+	flex-wrap: wrap;
+	gap: 20px;
+	margin-bottom: 30px;
+}
+.pastCard{
+	width: 23%;
+	padding: 0;
+	overflow: hidden;
+}
+.pastCard img, .wingCard img{
+	width: 100%;
+	display: block;
+}
+.pastCard .eventInfo{
+	padding: 12px 14px;
+}
+.pastCard p, .pastCard h3{
+	margin: 3px 0;
+}
+#wingList{
+	display: flex;
+	flex-wrap: wrap;
+	gap: 16px;
+	margin-bottom: 30px;
+}
+.wingCard{
+	width: 15%;
+}
+.wingCard img{
+	border: 1px solid #cfc6b8;
+	border-radius: 6px;
+}
+.wingCard p{
+	margin: 6px 0 0 0;
+	font-size: 14px;
+}
+
+/* report damage form */
+form label.inlineLabel{
+	display: inline;
+	font-weight: normal;
+}
+#report{
+	align-items: flex-start;
+}
+#report .tanBox{
+	flex: none;
+	width: 360px;
+}
+
+/* my account */
+#accountRow{
+	align-items: flex-start;
+}
+#accountForms{
+	flex: 1;
+}
+#yourHall{
+	flex: none;
+	width: 340px;
+	padding: 0;
+	overflow: hidden;
+}
+#yourHall img{
+	width: 100%;
+	display: block;
+}
+#yourHall h2{
+	margin: 4px 0;
+}
+.label{
+	font-size: 12px;
+	font-weight: bold;
+	color: #6b6b6b;
+	margin: 0;
+}
+input:disabled{
+	background-color: #f2f0eb;
+	color: #6b6b6b;
+}
+#yourHall .eventInfo{
+	padding: 16px 20px;
+}
+#logoutBox{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+#logoutBox h2{
+	margin: 0;
+}
+
+/* coming up cards */
+#upcomingList{
+	flex-wrap: wrap;
+}
+#upcomingList .upcomingCard{
+	flex: 0 0 calc(50% - 10px);
+	box-sizing: border-box;
+}
+
+/* meet the cfs (other halls) */
+#hallCFList{
+	display: flex;
+	flex-wrap: wrap;
+	gap: 20px;
+}
+#hallCFList .cfCard{
+	width: 23%;
+}
+.initial{
+	width: 96px;
+	height: 96px;
+	line-height: 96px;
+	margin: 0 auto;
+	border-radius: 50%;
+	background-color: #dbd6ce;
+	color: #6b6b6b;
+	font-size: 32px;
+	font-weight: bold;
+}
+
+/* swig duty box */
+#swigDuty{
+	margin-bottom: 20px;
+}
+
+/* hall bar (your hall / visiting) */
+#hallBar{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	background-color: #e9e2d6;
+	border-bottom: 1px solid #d8cfbf;
+	padding: 8px 48px;
+}
+#hallBar p{
+	margin: 0;
+	font-size: 14px;
+}
+#hallBar a{
+	font-weight: bold;
+}
+.pill{
+	display: inline-block;
+	background-color: #862633;
+	color: white;
+	border: 1.5px solid #862633;
+	font-size: 11px;
+	font-weight: bold;
+	letter-spacing: 0.8px;
+	padding: 2px 10px;
+	border-radius: 20px;
+	margin-right: 6px;
+}
+.outlinePill{
+	background-color: transparent;
+	color: #862633;
+}
+.soon{
+	color: #6b6b6b;
+	font-style: italic;
+}
+
+/* all halls: your hall card */
+#featuredHall{
+	display: flex;
+	background-color: white;
+	border: 2px solid #862633;
+	border-radius: 10px;
+	overflow: hidden;
+	margin-bottom: 30px;
+}
+#featuredHall img{
+	width: 42%;
+	height: 300px;
+	object-fit: cover;
+}
+#featuredInfo{
+	padding: 28px 36px;
+	flex: 1;
+}
+#featuredInfo h2{
+	margin: 10px 0 6px 0;
+	font-size: 30px;
+}
+.nextEvent{
+	background-color: #f8f4ec;
+	border-radius: 6px;
+	padding: 10px 14px;
+	margin: 14px 0;
+}
+.nextEvent p{
+	margin: 2px 0;
+}
+.nextLabel{
+	color: #862633;
+	font-size: 11px;
+	font-weight: bold;
+	letter-spacing: 0.8px;
+}
+#hallGrid .hallCard{
+	width: 18.6%;
+}
+.message{
+	background-color: #e9e2d6;
+	border-radius: 6px;
+	padding: 10px 14px;
+}
+.h-captcha{
+	margin: 12px 0;
+}
+img#loginPhoto{
+	width: 100%;
+	height: 240px;
+	object-fit: cover;
+	border-radius: 6px;
+}
+#dutyBox{
+	margin-bottom: 20px;
+}
