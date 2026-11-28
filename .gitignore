@@ -1,0 +1,6 @@
+config.php
+uploads/flyers/*
+uploads/reports/*
+!uploads/flyers/.keep
+!uploads/reports/.keep
+files/event_log.txt
