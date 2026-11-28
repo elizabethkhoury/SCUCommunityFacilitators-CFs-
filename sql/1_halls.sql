@@ -18,11 +18,11 @@ CREATE TABLE halls(
 
 -- blank values show "coming soon" on the site
 INSERT INTO halls (hall_key, name, short_name, photo, duty_phone, duty_hours, desk_hours, sort_order) VALUES
-('graham', 'Graham Residence Hall', 'Graham', 'images/graham-hall.jpg', '(408) 687-0202', 'Sun–Thu nights 7 PM – 8 AM, and all weekend from Fri 7 PM to Sun 7 PM', 'Open daily, 5 PM – 12 AM', 10),
-('finn', 'Finn Residence Hall', 'Finn', 'images/finn-hall.jpg', '', '', '', 20),
-('magis', 'Campisi & Sanfilippo (Magis)', 'Campisi & Sanfilippo', 'images/campisi-hall.jpg', '', '', '', 30),
-('sobrato', 'Sobrato Residence Hall', 'Sobrato', 'images/sobrato-hall.jpg', '', '', '', 40),
-('casa', 'Casa Italiana', 'Casa Italiana', 'images/casa-italiana-hall.jpg', '', '', '', 50),
-('swig', 'Swig Residence Hall', 'Swig', 'images/swig-hall.jpg', '(408) 595-1410', '', '', 60),
-('dunne', 'Dunne Residence Hall', 'Dunne', 'images/dunne-hall.jpg', '', '', '', 70),
-('mcwalsh', 'McLaughlin-Walsh & Nobili', 'McLaughlin-Walsh & Nobili', 'images/mclaughlin-walsh-hall.jpg', '', '', '', 80);
+('graham', 'Graham Residence Hall', 'Graham', 'images/graham/graham-hall.jpg', '(408) 687-0202', 'Sun–Thu nights 7 PM – 8 AM, and all weekend from Fri 7 PM to Sun 7 PM', 'Open daily, 5 PM – 12 AM', 10),
+('finn', 'Finn Residence Hall', 'Finn', 'images/finn/finn-hall.jpg', '', '', '', 20),
+('magis', 'Campisi & Sanfilippo (Magis)', 'Campisi & Sanfilippo', 'images/magis/campisi-hall.jpg', '', '', '', 30),
+('sobrato', 'Sobrato Residence Hall', 'Sobrato', 'images/sobrato/sobrato-hall.jpg', '', '', '', 40),
+('casa', 'Casa Italiana', 'Casa Italiana', 'images/casa/casa-italiana-hall.jpg', '', '', '', 50),
+('swig', 'Swig Residence Hall', 'Swig', 'images/swig/swig-hall.jpg', '(408) 595-1410', '', '', 60),
+('dunne', 'Dunne Residence Hall', 'Dunne', 'images/dunne/dunne-hall.jpg', '', '', '', 70),
+('mcwalsh', 'McLaughlin-Walsh & Nobili', 'McLaughlin-Walsh & Nobili', 'images/mcwalsh/mclaughlin-walsh-hall.jpg', '', '', '', 80);
