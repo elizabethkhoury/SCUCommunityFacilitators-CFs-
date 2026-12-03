@@ -1,5 +1,5 @@
 -- cfs table and the CFs in each hall
--- only Graham and Swig have photos and emails for now
+-- only some halls have photos and emails for now
 USE cf_site;
 SET NAMES utf8mb4;
 
@@ -110,11 +110,11 @@ INSERT INTO cfs (hall_key, name, sort_order) VALUES ('dunne', 'Song', 100);
 -- mcwalsh
 INSERT INTO cfs (hall_key, name, sort_order) VALUES ('mcwalsh', 'Alan', 10);
 INSERT INTO cfs (hall_key, name, sort_order) VALUES ('mcwalsh', 'Charlie', 20);
-INSERT INTO cfs (hall_key, name, sort_order) VALUES ('mcwalsh', 'Darasimi', 30);
+INSERT INTO cfs (hall_key, name, email, photo, about, sort_order) VALUES ('mcwalsh', 'Darasimi', 'eogunleye@scu.edu', 'images/mcwalsh/cfs/darasimi.jpg', 'McLaughlin-Walsh 3rd Floor · she/her', 30);
 INSERT INTO cfs (hall_key, name, sort_order) VALUES ('mcwalsh', 'Leslie', 40);
 INSERT INTO cfs (hall_key, name, sort_order) VALUES ('mcwalsh', 'Lety', 50);
 INSERT INTO cfs (hall_key, name, sort_order) VALUES ('mcwalsh', 'Maya', 60);
-INSERT INTO cfs (hall_key, name, sort_order) VALUES ('mcwalsh', 'Migo', 70);
-INSERT INTO cfs (hall_key, name, sort_order) VALUES ('mcwalsh', 'Omar', 80);
+INSERT INTO cfs (hall_key, name, email, photo, about, sort_order) VALUES ('mcwalsh', 'Migo', 'jhizon@scu.edu', 'images/mcwalsh/cfs/migo.jpg', 'Nobili 3rd Floor · he/him', 70);
+INSERT INTO cfs (hall_key, name, email, photo, about, sort_order) VALUES ('mcwalsh', 'Omar', 'oservaciotrinidad@scu.edu', 'images/mcwalsh/cfs/omar.jpg', 'Nobili 2nd Floor · he/him', 80);
 INSERT INTO cfs (hall_key, name, sort_order) VALUES ('mcwalsh', 'Priyanka', 90);
 INSERT INTO cfs (hall_key, name, sort_order) VALUES ('mcwalsh', 'Varun', 100);

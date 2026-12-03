@@ -38,6 +38,9 @@
 			echo "<p>".show($cf["about"])."</p>";
 		}else{
 			echo "<p class='info'>Community Facilitator</p>";
+			if($cf["about"] != ""){
+				echo "<p>".show($cf["about"])."</p>";
+			}
 		}
 		if($cf["email"] != ""){
 			echo "<p><a href='".gmailLink($cf["email"])."' target='_blank'>Contact &rarr;</a></p>";
