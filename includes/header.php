@@ -71,7 +71,7 @@
 				}else{
 					$myHall = $_SESSION["hall"];
 					echo "<p><span class='pill outlinePill'>VISITING</span> <b>You're viewing ".show($halls[$hall]["name"])."</b></p>";
-					echo "<p><a href='home.php?hall=$myHall'>&larr; Back to ".show($halls[$myHall]["short_name"]).", your hall</a></p>";
+					echo "<p><a href='home.php?hall=$myHall'>Back to ".show($halls[$myHall]["short_name"]).", your hall</a></p>";
 				}
 				echo "</div>";
 			}

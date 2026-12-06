@@ -36,30 +36,13 @@
 		<style>
 			/* Compact welcome banner, matching the page mockups. */
 			#welcome {
-				display: flex;
-				align-items: center;
-				justify-content: space-between;
-				gap: 24px;
 				margin-bottom: 24px;
 				padding-top: 25px;
 			}
 			#welcomeText {
 				float: none;
-				width: 50%;
+				width: 100%;
 				padding-top: 0;
-			}
-			#welcomePhoto {
-				float: none;
-				display: block;
-				width: 47.5%;
-				height: auto;
-				aspect-ratio: 2 / 1;
-				max-height: 280px;
-				object-fit: cover;
-				object-position: center;
-				margin-top: 8px;
-				transform: translateY(24px);
-				flex-shrink: 0;
 			}
 			#hallGrid {
 				display: grid;
@@ -88,16 +71,6 @@
 				}
 			}
 			@media (max-width: 760px) {
-				#welcome { 
-					flex-direction: column; 
-					align-items: stretch; 
-				}
-				#welcomeText, #welcomePhoto { 
-					width: 100%; 
-				}
-				#welcomePhoto { 
-					transform: none; 
-				}
 				#hallGrid { 
 					grid-template-columns: repeat(2, minmax(0, 1fr)); 
 				}
@@ -108,10 +81,9 @@
 				<div id="welcomeText">
 					<h1>Welcome, Broncos!</h1>
 					<p>Every residence hall at SCU has a team of Community Facilitators (CFs). Find your hall, meet your CFs, and see what's going on across campus.</p>
-					<a class="button" href="home.php?hall=<?php echo $myHall; ?>">Go to my hall: <?php echo show($mine["short_name"]); ?> &rarr;</a>
+					<a class="button" href="home.php?hall=<?php echo $myHall; ?>">Go to my hall: <?php echo show($mine["short_name"]); ?></a>
 					<a class="button outlineButton" href="who.php?hall=<?php echo $myHall; ?>">Who do I call?</a>
 				</div>
-				<img id="welcomePhoto" src="images/mission-campus.jpg" alt="Mission Santa Clara on campus"/>
 			</div>
 
 			<h2>Your hall</h2>
@@ -146,7 +118,7 @@
 						echo "<div class='box hallCard'>";
 						echo "<div class='hallPhoto'><img src='".$b["photo"]."' alt='".$b["name"]." Hall'/></div>";
 						echo "<h3>".$b["name"]."</h3>";
-						echo "<a href='home.php?hall=".$b["hall"]."'>Visit ".$b["name"]." &rarr;</a>";
+						echo "<a href='home.php?hall=".$b["hall"]."'>Visit ".$b["name"]."</a>";
 						echo "</div>";
 					}
 				?>

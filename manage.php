@@ -153,7 +153,7 @@
 		</style>
 		<div class="content">
 			<h1>Manage <?php echo $short; ?> Events</h1>
-			<p><a href="events.php?hall=<?php echo $hall; ?>">&larr; Back to events</a></p>
+			<p><a href="events.php?hall=<?php echo $hall; ?>">Back to events</a></p>
 
 			<?php
 				if(isset($_GET["done"])){

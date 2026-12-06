@@ -43,7 +43,7 @@
 			}
 		}
 		if($cf["email"] != ""){
-			echo "<p><a href='".gmailLink($cf["email"])."' target='_blank'>Contact &rarr;</a></p>";
+			echo "<p><a href='".gmailLink($cf["email"])."' target='_blank'>Contact</a></p>";
 		}
 		echo "</div>";
 	}

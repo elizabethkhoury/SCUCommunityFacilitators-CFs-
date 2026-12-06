@@ -81,22 +81,22 @@
 				<div class="box">
 					<h3>Meet the CFs</h3>
 					<p class="small"><?php echo $meetTile; ?></p>
-					<a href="meet.php?hall=<?php echo $hall; ?>">Go &rarr;</a>
+					<a href="meet.php?hall=<?php echo $hall; ?>">Go</a>
 				</div>
 				<div class="box">
 					<h3>Who Do I Call?</h3>
 					<p class="small">Lockouts, roommate issues, emergencies, and who to contact.</p>
-					<a href="who.php?hall=<?php echo $hall; ?>">Go &rarr;</a>
+					<a href="who.php?hall=<?php echo $hall; ?>">Go</a>
 				</div>
 				<div class="box">
 					<h3>Events</h3>
 					<p class="small"><?php echo $eventsTile; ?></p>
-					<a href="events.php?hall=<?php echo $hall; ?>">Go &rarr;</a>
+					<a href="events.php?hall=<?php echo $hall; ?>">Go</a>
 				</div>
 				<div class="box">
 					<h3>Resources</h3>
 					<p class="small">Work orders, campus offices, and helpful links.</p>
-					<a href="resources.php?hall=<?php echo $hall; ?>">Go &rarr;</a>
+					<a href="resources.php?hall=<?php echo $hall; ?>">Go</a>
 				</div>
 			</div>
 
@@ -105,7 +105,7 @@
 					<h2>Recent &amp; upcoming in <?php echo $short; ?></h2>
 					<!-- scripts/home.js fills this in with the events from events_json.php -->
 					<div id="recentList"><p class="small">Loading events...</p></div>
-					<p><a href="events.php?hall=<?php echo $hall; ?>">See all events &rarr;</a></p>
+					<p><a href="events.php?hall=<?php echo $hall; ?>">See all events</a></p>
 				</div>
 				<div class="tanBox">
 					<h2>Something broken in your room?</h2>

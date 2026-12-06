@@ -37,7 +37,7 @@
 			# Some leaders don't have an email yet, so only show it when we have one
 			if(!empty($l["email"])){
 				echo "<p class='small'>".show($l["email"])."</p>";
-				echo "<a class='button outlineButton' href='".gmailLink($l["email"])."' target='_blank'>Email $first &rarr;</a>";
+				echo "<a class='button outlineButton' href='".gmailLink($l["email"])."' target='_blank'>Email $first</a>";
 			}else{
 				echo "<p class='small'>Email coming soon</p>";
 			}

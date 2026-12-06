@@ -146,7 +146,7 @@
 							&middot;
 							<?php echo $floorCount > 0 ? $floorCount.($floorCount == 1 ? " floor" : " floors") : "Floor count coming soon"; ?>
 						</p>
-						<p style="margin: 6px 0 0;"><a style="font-weight: bold; color: #862633;" href="home.php?hall=<?php echo show($myHall); ?>">Go to <?php echo show($halls[$myHall]["short_name"]); ?> Home &rarr;</a></p>
+						<p style="margin: 6px 0 0;"><a style="font-weight: bold; color: #862633;" href="home.php?hall=<?php echo show($myHall); ?>">Go to <?php echo show($halls[$myHall]["short_name"]); ?> Home</a></p>
 
 					</div>
 				</div>

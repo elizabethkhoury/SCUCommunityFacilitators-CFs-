@@ -59,7 +59,7 @@
 						<p class="error"><?php echo $error; ?></p>
 						<input type="submit" class="button fullButton" value="Continue"/>
 					</form>
-					<p class="small"><a href="index.php">&larr; Back to log in</a></p>
+					<p class="small"><a href="index.php">Back to log in</a></p>
 				</div>
 			</div>
 		</div>
