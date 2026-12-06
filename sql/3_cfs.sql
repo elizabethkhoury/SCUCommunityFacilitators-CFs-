@@ -44,18 +44,18 @@ INSERT INTO cfs (hall_key, name, email, photo, sort_order) VALUES ('swig', 'Kash
 INSERT INTO cfs (hall_key, name, email, photo, sort_order) VALUES ('swig', 'Dom', 'dgmagana@scu.edu', 'images/swig/cfs/dom.jpg', 100);
 
 -- finn
-INSERT INTO cfs (hall_key, name, sort_order) VALUES ('finn', 'Anjie', 10);
-INSERT INTO cfs (hall_key, name, sort_order) VALUES ('finn', 'Arpitha', 20);
-INSERT INTO cfs (hall_key, name, sort_order) VALUES ('finn', 'Celeste', 30);
-INSERT INTO cfs (hall_key, name, sort_order) VALUES ('finn', 'Claire', 40);
-INSERT INTO cfs (hall_key, name, sort_order) VALUES ('finn', 'Colin', 50);
-INSERT INTO cfs (hall_key, name, sort_order) VALUES ('finn', 'Eli', 60);
-INSERT INTO cfs (hall_key, name, sort_order) VALUES ('finn', 'Emerson', 70);
-INSERT INTO cfs (hall_key, name, sort_order) VALUES ('finn', 'Graciela', 80);
-INSERT INTO cfs (hall_key, name, sort_order) VALUES ('finn', 'Kenna', 90);
-INSERT INTO cfs (hall_key, name, sort_order) VALUES ('finn', 'Lavanya', 100);
-INSERT INTO cfs (hall_key, name, sort_order) VALUES ('finn', 'Mia', 110);
-INSERT INTO cfs (hall_key, name, sort_order) VALUES ('finn', 'Vignesh', 120);
+INSERT INTO cfs (hall_key, name, photo, sort_order) VALUES ('finn', 'Anjie', 'images/finn/cfs/anjie.jpg', 10);
+INSERT INTO cfs (hall_key, name, photo, sort_order) VALUES ('finn', 'Arpitha', 'images/finn/cfs/arpitha.jpg', 20);
+INSERT INTO cfs (hall_key, name, photo, sort_order) VALUES ('finn', 'Celeste', 'images/finn/cfs/celeste.jpg', 30);
+INSERT INTO cfs (hall_key, name, photo, sort_order) VALUES ('finn', 'Claire', 'images/finn/cfs/claire.jpg', 40);
+INSERT INTO cfs (hall_key, name, photo, sort_order) VALUES ('finn', 'Colin', 'images/finn/cfs/colin.jpg', 50);
+INSERT INTO cfs (hall_key, name, photo, sort_order) VALUES ('finn', 'Eli', 'images/finn/cfs/eli.jpg', 60);
+INSERT INTO cfs (hall_key, name, photo, sort_order) VALUES ('finn', 'Emerson', 'images/finn/cfs/emerson.jpg', 70);
+INSERT INTO cfs (hall_key, name, photo, sort_order) VALUES ('finn', 'Graciela', 'images/finn/cfs/graciela.jpg', 80);
+INSERT INTO cfs (hall_key, name, photo, sort_order) VALUES ('finn', 'Kenna', 'images/finn/cfs/kenna.jpg', 90);
+INSERT INTO cfs (hall_key, name, photo, sort_order) VALUES ('finn', 'Lavanya', 'images/finn/cfs/lavanya.jpg', 100);
+INSERT INTO cfs (hall_key, name, photo, sort_order) VALUES ('finn', 'Mia', 'images/finn/cfs/mia.jpg', 110);
+INSERT INTO cfs (hall_key, name, photo, sort_order) VALUES ('finn', 'Vignesh', 'images/finn/cfs/vignesh.jpg', 120);
 
 -- sobrato
 INSERT INTO cfs (hall_key, name, sort_order) VALUES ('sobrato', 'Ashley', 10);
