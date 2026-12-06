@@ -9,7 +9,13 @@ A website for SCU residence hall students to meet their CFs, find who to call, s
 2. Start Apache and MySQL in the XAMPP control panel.
 3. In phpMyAdmin, import the files in `sql/` in number order (`1_halls.sql` makes the database).
 4. Copy `config.example.php` and name the copy `config.php`.
-5. Go to `localhost/SCUCommunityFacilitators-CFs-` and create an account.
+5. Make sure the folders `uploads/flyers`, `uploads/reports`, and `files` exist (create any that are missing). The site saves flyers, damage report photos, and `files/event_log.txt` there.
+6. On a Mac, let Apache write to those folders. In Terminal, from this folder, run:
+   `chmod 777 uploads/flyers uploads/reports files`
+   (Windows doesn't need this step.)
+7. Go to `localhost/SCUCommunityFacilitators-CFs-` and create an account.
+
+Note: the events pages, the event manager, and `sql/4_events.sql` are Sarayu's files. Make sure you have them before step 3, or the Events pages won't work.
 
 ## Who owns what
 - **Amita (branch: amita):** log in, sign up, log out, All Halls, My Account, hall home pages, leadership, `includes/auth.php`, `includes/hcaptcha.php`

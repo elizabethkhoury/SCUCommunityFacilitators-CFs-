@@ -1,0 +1,2 @@
+# Nobody can download the database (it has password hashes)
+Require all denied

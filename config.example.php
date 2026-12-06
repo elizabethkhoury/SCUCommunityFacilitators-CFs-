@@ -2,6 +2,11 @@
 	# copy this file and name it config.php
 	# config.php is not pushed to GitHub
 
+	# which database to use: "mysql" (XAMPP) or "sqlite" (SCU SSL server, which has no MySQL for PHP)
+	# for sqlite, make the database file first with: php sql/sqlite_setup.php
+	$dbType = "mysql";
+	$sqliteFile = __DIR__."/data/cf_site.db";
+
 	# database login (XAMPP default)
 	$server = "localhost";
 	$username = "root";

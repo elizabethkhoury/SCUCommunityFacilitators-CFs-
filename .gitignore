@@ -4,3 +4,5 @@ uploads/reports/*
 !uploads/flyers/.keep
 !uploads/reports/.keep
 files/event_log.txt
+data/*.db
+data/*.db-journal
