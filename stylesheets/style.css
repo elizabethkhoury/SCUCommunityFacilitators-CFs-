@@ -772,3 +772,131 @@ img#loginPhoto{
 #dutyBox{
 	margin-bottom: 20px;
 }
+
+/* smaller screens */
+img{
+	max-width: 100%;
+}
+.pastCard h3, .upcomingCard h3, .cfCard h3, .hallCard h3, .leaderCard h2{
+	overflow-wrap: break-word;
+}
+
+/* medium screens (small laptops, tablets) */
+@media (max-width: 1100px){
+	#topBar, .content, footer, #hallBar{
+		padding-left: 24px;
+		padding-right: 24px;
+	}
+	#siteName, #nav{
+		float: none;
+	}
+	#nav{
+		overflow: hidden;
+		margin-top: 8px;
+	}
+	.hallCard, #hallGrid .hallCard{
+		width: calc(33.3% - 11px);
+	}
+	.pastCard{
+		width: calc(33.3% - 14px);
+	}
+	.wingCard{
+		width: calc(25% - 12px);
+	}
+	#hallCFList .cfCard{
+		width: calc(33.3% - 14px);
+	}
+	.eventCard{
+		width: calc(50% - 10px);
+	}
+	#sidebar{
+		width: 260px;
+	}
+	#loginBox, #sideNotes, #report .tanBox, #yourHall{
+		width: 320px;
+	}
+}
+
+/* small screens (phones, narrow windows) */
+@media (max-width: 760px){
+	.navA{
+		padding: 8px 8px;
+	}
+	.loginLink{
+		margin-left: 0;
+	}
+	#topNote{
+		float: none;
+		margin-top: 6px;
+	}
+	.content{
+		min-height: 0;
+	}
+	/* stack side-by-side sections */
+	.row, #meetLayout, #featuredHall, .leaderCard, .upcomingCard, #logoutBox, #hallBar{
+		flex-direction: column;
+		align-items: stretch;
+	}
+	#welcomeText, #welcomePhoto, #meetIntro, #teamPhoto{
+		float: none;
+		width: 100%;
+		padding-top: 0;
+	}
+	#sidebar, #loginBox, #sideNotes, #report .tanBox, #yourHall{
+		width: 100%;
+		margin-top: 0;
+	}
+	#featuredHall img{
+		width: 100%;
+		min-height: 0;
+		max-height: 260px;
+	}
+	#upcomingList .upcomingCard{
+		flex: 1 1 100%;
+	}
+	.upcomingCard img{
+		width: 100%;
+		max-width: 320px;
+	}
+	.leaderCard{
+		text-align: center;
+	}
+	.leaderCard img{
+		margin: 0 auto;
+	}
+	/* two cards per row */
+	.hallCard, #hallGrid .hallCard, .pastCard, .eventCard, #hallCFList .cfCard, .cfCard{
+		width: calc(50% - 10px);
+	}
+	.wingCard{
+		width: calc(33.3% - 11px);
+	}
+	select{
+		width: 100%;
+	}
+	input[type="text"], input[type="email"], input[type="password"], input[type="date"], input[type="time"], textarea{
+		width: 100%;
+		box-sizing: border-box;
+	}
+	.footerLeft, .footerRight{
+		float: none;
+	}
+	h1{
+		font-size: 30px;
+	}
+}
+
+/* very small screens */
+@media (max-width: 480px){
+	#topBar, .content, footer, #hallBar{
+		padding-left: 14px;
+		padding-right: 14px;
+	}
+	/* one card per row */
+	.hallCard, #hallGrid .hallCard, .pastCard, .eventCard, #hallCFList .cfCard, .cfCard{
+		width: 100%;
+	}
+	.wingCard{
+		width: calc(50% - 8px);
+	}
+}
