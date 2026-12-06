@@ -191,19 +191,17 @@ hr{
 
 /* meet the cfs */
 #meetTop{
-	display: flex;
-	align-items: center;
-	gap: 48px;
+	overflow: hidden;
 	margin-bottom: 30px;
 }
 #meetIntro{
+	float: left;
 	width: 55%;
 	padding-top: 30px;
 }
-/* sits next to the intro, not on the far right */
 #teamPhoto{
+	float: right;
 	width: 420px;
-	max-width: 40%;
 	border-radius: 8px;
 }
 #meetLayout{
@@ -835,14 +833,13 @@ img{
 		min-height: 0;
 	}
 	/* stack side-by-side sections */
-	.row, #meetTop, #meetLayout, #featuredHall, .leaderCard, .upcomingCard, #logoutBox, #hallBar{
+	.row, #meetLayout, #featuredHall, .leaderCard, .upcomingCard, #logoutBox, #hallBar{
 		flex-direction: column;
 		align-items: stretch;
 	}
 	#welcomeText, #welcomePhoto, #meetIntro, #teamPhoto{
 		float: none;
 		width: 100%;
-		max-width: 100%;
 		padding-top: 0;
 	}
 	#sidebar, #loginBox, #sideNotes, #report .tanBox, #yourHall{
