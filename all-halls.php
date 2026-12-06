@@ -16,16 +16,16 @@
 
 	# Every building gets a card. Campisi and Sanfilippo share one community, and so do McLaughlin-Walsh and Nobili.
 	$buildings = array(
-		array("name" => "Graham", "hall" => "graham", "photo" => "images/graham-hall.jpg"),
-		array("name" => "Finn", "hall" => "finn", "photo" => "images/finn-hall.jpg"),
-		array("name" => "Campisi", "hall" => "magis", "photo" => "images/campisi-hall.jpg"),
-		array("name" => "Sanfilippo", "hall" => "magis", "photo" => "images/sanfilippo-hall.jpg"),
-		array("name" => "Sobrato", "hall" => "sobrato", "photo" => "images/sobrato-hall.jpg"),
-		array("name" => "Casa Italiana", "hall" => "casa", "photo" => "images/casa-italiana-hall.jpg"),
-		array("name" => "Swig", "hall" => "swig", "photo" => "images/swig-hall.jpg"),
-		array("name" => "Dunne", "hall" => "dunne", "photo" => "images/dunne-hall.jpg"),
-		array("name" => "McLaughlin-Walsh", "hall" => "mcwalsh", "photo" => "images/mclaughlin-walsh-hall.jpg"),
-		array("name" => "Nobili", "hall" => "mcwalsh", "photo" => "images/nobili-hall.jpg")
+		array("name" => "Graham", "hall" => "graham", "photo" => "images/graham/graham-hall.jpg"),
+		array("name" => "Finn", "hall" => "finn", "photo" => "images/finn/finn-hall.jpg"),
+		array("name" => "Campisi", "hall" => "magis", "photo" => "images/magis/campisi-hall.jpg"),
+		array("name" => "Sanfilippo", "hall" => "magis", "photo" => "images/magis/sanfilippo-hall.jpg"),
+		array("name" => "Sobrato", "hall" => "sobrato", "photo" => "images/sobrato/sobrato-hall.jpg"),
+		array("name" => "Casa Italiana", "hall" => "casa", "photo" => "images/casa/casa-italiana-hall.jpg"),
+		array("name" => "Swig", "hall" => "swig", "photo" => "images/swig/swig-hall.jpg"),
+		array("name" => "Dunne", "hall" => "dunne", "photo" => "images/dunne/dunne-hall.jpg"),
+		array("name" => "McLaughlin-Walsh", "hall" => "mcwalsh", "photo" => "images/mcwalsh/mclaughlin-walsh-hall.jpg"),
+		array("name" => "Nobili", "hall" => "mcwalsh", "photo" => "images/mcwalsh/nobili-hall.jpg")
 	);
 
 	$pageTitle = "All Halls";

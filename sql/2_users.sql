@@ -27,14 +27,19 @@ CREATE TABLE leaders(
 ) DEFAULT CHARSET=utf8mb4;
 
 INSERT INTO leaders (hall_key, name, role, email, photo, sort_order) VALUES
-('graham', 'Kaitlyn Bladt', 'Resident Director (RD)', 'kbladt@scu.edu', 'images/leadership/kaitlyn.jpg', 10),
-('graham', 'Zach Carlson', 'Assistant Resident Director (ARD)', 'zcarlson@scu.edu', 'images/leadership/zach.jpg', 20),
-('graham', 'Hunter Fredericksen', 'Spirituality Facilitator (SF)', 'rfredericksen@scu.edu', 'images/leadership/hunter.jpg', 30),
-('graham', 'Dr. Susan Kennedy', 'Faculty Director (FD)', 'skennedy3@scu.edu', 'images/leadership/kennedy.jpg', 40),
+('graham', 'Kaitlyn Bladt', 'Resident Director (RD)', 'kbladt@scu.edu', 'images/graham/leadership/kaitlyn.jpg', 10),
+('graham', 'Zach Carlson', 'Assistant Resident Director (ARD)', 'zcarlson@scu.edu', 'images/graham/leadership/zach.jpg', 20),
+('graham', 'Hunter Fredericksen', 'Spirituality Facilitator (SF)', 'rfredericksen@scu.edu', 'images/graham/leadership/hunter.jpg', 30),
+('graham', 'Dr. Susan Kennedy', 'Faculty Director (FD)', 'skennedy3@scu.edu', 'images/graham/leadership/kennedy.jpg', 40),
 ('swig', 'Gabriela Ruelas', 'Resident Director (RD)', 'ganayaruelas@scu.edu', 'images/swig/leadership/gabriela.jpg', 10),
 ('swig', 'Tommy Goyette', 'Assistant Resident Director (ARD)', 'tgoyette@scu.edu', 'images/swig/leadership/tommy.jpg', 20),
 ('swig', 'Nick Snyder', 'Spirituality Facilitator (SF)', 'nsnyder@scu.edu', 'images/swig/leadership/nick.jpg', 30),
-('swig', 'Sreela Sarkar', 'Faculty Director (FD)', 'ssarkar@scu.edu', 'images/swig/leadership/sreela.jpg', 40);
+('swig', 'Sreela Sarkar', 'Faculty Director (FD)', 'ssarkar@scu.edu', 'images/swig/leadership/sreela.jpg', 40),
+('finn', 'Lupe', 'Resident Director (RD)', NULL, 'images/finn/leadership/lupe.jpg', 10),
+('finn', 'Kira', 'Assistant Resident Director (ARD)', NULL, 'images/finn/leadership/kira.jpg', 20),
+('finn', 'Dr. Chan Thai', 'Faculty Director (FD)', NULL, 'images/finn/leadership/chan.jpg', 30),
+('finn', 'Shelley Byron', 'Spirituality Facilitator (SF)', NULL, 'images/finn/leadership/shelley.jpg', 40),
+('mcwalsh', 'Jamie Ly', 'Resident Director (RD)', 'jly2@scu.edu', 'images/mcwalsh/leadership/jamie.jpg', 10);
 
 
 -- Keeps people logged in for 30 days (see includes/auth.php)
