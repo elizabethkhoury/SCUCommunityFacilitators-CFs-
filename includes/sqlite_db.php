@@ -23,6 +23,12 @@
 
 		# SELECT gives back a result with num_rows and fetch_assoc, anything else gives back true
 		function query($sql){
+			# SQLite doesn't have CURDATE() or DATE_SUB(), so put in today's date instead
+			$sql = preg_replace_callback("/DATE_SUB\(CURDATE\(\),\s*INTERVAL\s+(\d+)\s+DAY\)/i", function($m){
+				return "'".date("Y-m-d", strtotime("-".$m[1]." days"))."'";
+			}, $sql);
+			$sql = str_ireplace("CURDATE()", "'".date("Y-m-d")."'", $sql);
+
 			$statement = $this->pdo->query($sql);
 			if($statement->columnCount() > 0){
 				return new SqliteResult($statement->fetchAll(PDO::FETCH_ASSOC));
