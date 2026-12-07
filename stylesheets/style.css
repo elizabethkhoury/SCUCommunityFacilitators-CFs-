@@ -615,6 +615,23 @@ form label.inlineLabel{
 #accountForms{
 	flex: 1;
 }
+/* headings sit closer to the top of the account boxes */
+#accountForms .box h2:first-child{
+	margin-top: 0;
+}
+.roleBadge{
+	display: inline-block;
+	margin: 0;
+	padding: 6px 16px;
+	border-radius: 20px;
+	background-color: #862633;
+	color: white;
+	font-weight: bold;
+}
+.studentBadge{
+	background-color: #e9e2d6;
+	color: #2a2a2a;
+}
 #yourHall{
 	flex: none;
 	width: 340px;

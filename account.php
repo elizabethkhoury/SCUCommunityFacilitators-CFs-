@@ -86,7 +86,14 @@
 				<div id="accountForms">
 					<div class="box">
 						<h2>Account type</h2>
-						<h3 style="color: #6b6b6b; font-size: 17.5px;"><?php echo show($roleName); ?></h3>
+						<?php
+							# CFs and staff get a check mark so it's clear they're verified
+							if(isCF() || isStaff()){
+								echo "<p class='roleBadge'>&#10003; ".show($roleName)."</p>";
+							}else{
+								echo "<p class='roleBadge studentBadge'>".show($roleName)."</p>";
+							}
+						?>
 					</div>
 					<br/>
 					<div class="box">
