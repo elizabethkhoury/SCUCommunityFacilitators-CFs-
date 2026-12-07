@@ -519,6 +519,15 @@ a[href^="tel:"]{
 	height: 150px;
 	border-radius: 50%;
 }
+.leaderCard .leaderInitial{
+	flex: none;
+	width: 150px;
+	height: 150px;
+	line-height: 150px;
+	margin: 0;
+	text-align: center;
+	font-size: 48px;
+}
 .leaderCard h2{
 	color: #2a2a2a;
 	margin: 0;
@@ -861,7 +870,7 @@ img{
 	.leaderCard{
 		text-align: center;
 	}
-	.leaderCard img{
+	.leaderCard img, .leaderCard .leaderInitial{
 		margin: 0 auto;
 	}
 	/* two cards per row */

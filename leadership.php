@@ -30,7 +30,13 @@
 			if($first == "Dr."){
 				$first = "Dr. ".$parts[count($parts) - 1];
 			}
-			echo "<img src='".$l["photo"]."' alt='Photo of ".show($l["name"])."'/>";
+			# No photo yet, so show their first initial instead
+			if(!empty($l["photo"])){
+				echo "<img src='".$l["photo"]."' alt='Photo of ".show($l["name"])."'/>";
+			}else{
+				$letter = ($parts[0] == "Dr.") ? $parts[1][0] : $parts[0][0];
+				echo "<div class='initial leaderInitial'>".show($letter)."</div>";
+			}
 			echo "<div>";
 			echo "<h2>".show($l["name"])."</h2>";
 			echo "<p class='role'>$role</p>";

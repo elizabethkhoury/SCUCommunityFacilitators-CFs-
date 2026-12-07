@@ -35,11 +35,32 @@ INSERT INTO leaders (hall_key, name, role, email, photo, sort_order) VALUES
 ('swig', 'Tommy Goyette', 'Assistant Resident Director (ARD)', 'tgoyette@scu.edu', 'images/swig/leadership/tommy.jpg', 20),
 ('swig', 'Nick Snyder', 'Spirituality Facilitator (SF)', 'nsnyder@scu.edu', 'images/swig/leadership/nick.jpg', 30),
 ('swig', 'Sreela Sarkar', 'Faculty Director (FD)', 'ssarkar@scu.edu', 'images/swig/leadership/sreela.jpg', 40),
-('finn', 'Lupe', 'Resident Director (RD)', NULL, 'images/finn/leadership/lupe.jpg', 10),
-('finn', 'Kira', 'Assistant Resident Director (ARD)', NULL, 'images/finn/leadership/kira.jpg', 20),
-('finn', 'Dr. Chan Thai', 'Faculty Director (FD)', NULL, 'images/finn/leadership/chan.jpg', 30),
-('finn', 'Shelley Byron', 'Spirituality Facilitator (SF)', NULL, 'images/finn/leadership/shelley.jpg', 40),
-('mcwalsh', 'Jamie Ly', 'Resident Director (RD)', 'jly2@scu.edu', 'images/mcwalsh/leadership/jamie.jpg', 10);
+('finn', 'Lupe Ponce-Gome', 'Resident Director (RD)', 'lponcegomez@scu.edu', 'images/finn/leadership/lupe.jpg', 10),
+('finn', 'Kira Whetstone', 'Assistant Resident Director (ARD)', 'kwhetstone@scu.edu', 'images/finn/leadership/kira.jpg', 20),
+('finn', 'Dr. Chan Thai', 'Faculty Director (FD)', 'cthai@scu.edu', 'images/finn/leadership/chan.jpg', 30),
+('finn', 'Shelley Byron', 'Spirituality Facilitator (SF)', 'sbyron@scu.edu', 'images/finn/leadership/shelley.jpg', 40),
+('mcwalsh', 'Jamie Ly', 'Resident Director (RD)', 'jly2@scu.edu', 'images/mcwalsh/leadership/jamie.jpg', 10),
+-- the rest come from each hall's Contact Us section on scu.edu/living
+-- no photo yet, so the card shows their first initial
+('mcwalsh', 'Aarush Malik', 'Assistant Resident Director (ARD)', 'aimalik@scu.edu', NULL, 20),
+('mcwalsh', 'Khushi Dahiya', 'Spirituality Facilitator (SF)', 'kdahiya@scu.edu', NULL, 30),
+('mcwalsh', 'Evelyn Ferraro', 'Faculty Director (FD)', 'eferraro@scu.edu', NULL, 40),
+-- Magis RD is listed as "To Be Announced", so it stays "coming soon"
+('magis', 'Armen Kazazean', 'Assistant Resident Director (ARD)', 'akazazean@scu.edu', NULL, 20),
+('magis', 'Bianca Duarte', 'Spirituality Facilitator (SF)', 'bduarte@scu.edu', NULL, 30),
+('magis', 'Katie Dowse', 'Faculty Director (FD)', 'kdowse@scu.edu', NULL, 40),
+('sobrato', 'Vanessa Blaylock', 'Resident Director (RD)', 'vblaylock@scu.edu', NULL, 10),
+('sobrato', 'Faith Dang', 'Assistant Resident Director (ARD)', 'fldang@scu.edu', NULL, 20),
+('sobrato', 'Taylor Monge', 'Spirituality Facilitator (SF)', 'tmonge@scu.edu', NULL, 30),
+('sobrato', 'Brita Bookser', 'Faculty Director (FD)', 'bbookser@scu.edu', NULL, 40),
+('casa', 'Anna Eidmann', 'Resident Director (RD)', 'aeidmann@scu.edu', NULL, 10),
+('casa', 'Victor Bueno Garcia', 'Assistant Resident Director (ARD)', 'vbgarcia@scu.edu', NULL, 20),
+('casa', 'Justin Seidel', 'Spirituality Facilitator (SF)', 'jseidel@scu.edu', NULL, 30),
+('casa', 'Michael Taylor', 'Faculty Director (FD)', 'mjtaylor@scu.edu', NULL, 40),
+('dunne', 'Marqueze Kennedy', 'Resident Director (RD)', 'mkennedy2@scu.edu', NULL, 10),
+('dunne', 'Shloka Raghavan', 'Assistant Resident Director (ARD)', 'sraghavan3@scu.edu', NULL, 20),
+('dunne', 'Ore Otegbade', 'Spirituality Facilitator (SF)', 'ootegbade@scu.edu', NULL, 30),
+('dunne', 'Hamed Akbari', 'Faculty Director (FD)', 'hakbari@scu.edu', NULL, 40);
 
 
 -- Keeps people logged in for 30 days (see includes/auth.php)
