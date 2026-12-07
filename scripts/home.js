@@ -21,11 +21,15 @@ class HallEvent{
 	// Makes the HTML for this event
 	toHTML(){
 		let html = "<p><span class='date'>" + safe(this.date) + "</span> &nbsp; <b>" + safe(this.title) + "</b><br/>";
+		// only show the parts the flyer has
+		let parts = [];
 		if(this.time != ""){
-			html += "<span class='small'>" + safe(this.time) + " &middot; Hosted by " + safe(this.hosts) + "</span></p>";
-		}else{
-			html += "<span class='small'>Hosted by " + safe(this.hosts) + "</span></p>";
+			parts.push(safe(this.time));
 		}
+		if(this.hosts != ""){
+			parts.push("Hosted by " + safe(this.hosts));
+		}
+		html += "<span class='small'>" + parts.join(" &middot; ") + "</span></p>";
 		return html;
 	}
 }

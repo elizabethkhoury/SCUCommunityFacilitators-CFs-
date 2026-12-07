@@ -96,6 +96,40 @@ INSERT INTO events (hall_key, title, event_date, event_time, location, hosts, fl
 ('swig', 'Cozy Winter Night', '2026-12-01', '8:00 - 9:30 PM', 'Swig', 'CFs Emma & Dom', 'images/swig/flyers/cozy-winter-night.jpg'),
 ('swig', 'Squeeze the Stress Away', '2026-12-02', '7:30 - 8:30 PM', 'Swig Lobby', 'CFs Kyanh & Dom', 'images/swig/flyers/squeeze-the-stress-away.jpg');
 
+-- mcwalsh (McLaughlin-Walsh & Nobili)
+INSERT INTO events (hall_key, title, event_date, event_time, location, hosts, flyer) VALUES
+('mcwalsh', 'Unity RLC Blessing', '2026-09-20', '6:15 PM', 'McLaughlin-Walsh Lobby and Nobili Lobby', '', 'images/mcwalsh/flyers/unity-rlc-blessing.jpg'),
+('mcwalsh', '4th Floor Nobili Social: Floats', '2026-09-22', '6 - 7 PM', 'Nobili Den', '', 'images/mcwalsh/flyers/nobili-4th-floor-social.jpg'),
+('mcwalsh', 'Floor Two Social: You''re One Smart Cookie!', '2026-09-22', '7 - 8 PM', 'Floor 2 Lounge', '', 'images/mcwalsh/flyers/smart-cookie.jpg'),
+('mcwalsh', 'Snoopy Social', '2026-09-22', '7:00 PM', 'Nobili 4th Floor Lounge', 'CF Omar & Charlie', 'images/mcwalsh/flyers/snoopy-social.jpg'),
+('mcwalsh', 'Popsicle Party', '2026-09-22', '8 PM', 'McWalsh Classroom', '', 'images/mcwalsh/flyers/unity-popsicle-party.jpg'),
+('mcwalsh', 'Gender Inclusive Housing Mixer', '2026-09-23', '7:30 - 8:30 PM', 'Nobili Den', '', 'images/mcwalsh/flyers/gender-inclusive-housing-mixer.jpg'),
+('mcwalsh', '3rd Floor Social', '2026-09-23', '7:30 PM', '3rd Floor Nobili', 'CF Migo', 'images/mcwalsh/flyers/nobili-3rd-floor-social.jpg'),
+('mcwalsh', '1st Floor McWalsh Social', '2026-09-24', '7 - 8 PM', '1st Classroom', '', 'images/mcwalsh/flyers/mcwalsh-1st-floor-social.jpg'),
+('mcwalsh', 'Ice Cream Sundaes', '2026-09-25', '7:00 - 8:00 PM', '3rd Floor Lounge', 'CFs Varun & Darasimi', 'images/mcwalsh/flyers/ice-cream-sundaes.jpg'),
+('mcwalsh', 'Coraline Watch Party', '2026-09-29', '7:45 PM', 'Nobili Den', 'CF Leslie', 'images/mcwalsh/flyers/coraline-watch-party.jpg'),
+('mcwalsh', 'Build-A-Bear Workshop', '2026-09-30', '7:30 PM', 'McWalsh Classroom', '', 'images/mcwalsh/flyers/unity-build-a-bear.jpg'),
+('mcwalsh', 'Mental Health Cookies', '2026-10-02', '7:30 - 8:30 PM', 'Varsi Hall', 'CF Migo', 'images/mcwalsh/flyers/mental-health-and-cookies.jpg'),
+('mcwalsh', 'Run & Refuel', '2026-10-06', '8:15 - 9:15 AM', 'Nobili Hall Front Lawn', 'CF Omar', 'images/mcwalsh/flyers/run-and-refuel.jpg'),
+('mcwalsh', 'Power Walk & Protein Iced Coffee', '2026-10-06', '8:30 - 9:30 AM', 'Nobili Hall Main Entrance Lobby', 'CF Omar', 'images/mcwalsh/flyers/power-walk-and-iced-coffee.jpg'),
+('mcwalsh', 'Creative Hour', '2026-10-06', '7:00 - 8:00 PM', 'McLaughlin-Walsh Classroom', 'Unity Leadership Team', 'images/mcwalsh/flyers/creative-hour.jpg'),
+('mcwalsh', 'Painted Pot Party!', '2026-10-07', '7 PM', 'Nobili 4th Floor Lounge', '', 'images/mcwalsh/flyers/painted-pot-party.jpg'),
+('mcwalsh', 'Relaxed Budgeting', '2026-10-08', '7:00 PM', '', 'CFs Alan, Varun, Migo & SF Khushi', 'images/mcwalsh/flyers/relaxed-budgeting.jpg'),
+('mcwalsh', 'Totes & Floats', '2026-10-13', '7:30 - 8:30 PM', 'McWalsh Classroom', 'CF Maya', 'images/mcwalsh/flyers/totes-and-floats.jpg'),
+('mcwalsh', 'Send Sweet Notes Home', '2026-10-14', '7:30 - 8:30 PM', 'McWalsh Classroom', '', 'images/mcwalsh/flyers/send-sweet-notes-home.jpg'),
+('mcwalsh', 'DIY Stress Balls', '2026-10-15', '7:00 - 8:00 PM', '', 'CF Alan', 'images/mcwalsh/flyers/diy-stress-balls.jpg'),
+('mcwalsh', 'Transformers Movie Night', '2026-10-20', '7 PM', 'McWalsh Classroom', 'CF Alan', 'images/mcwalsh/flyers/transformers-movie-night.jpg'),
+('mcwalsh', 'Donut Stress', '2026-10-22', '7:00 - 8:00 PM', 'McWalsh Classroom', 'CF Varun & Priyanka', 'images/mcwalsh/flyers/donut-stress.jpg'),
+('mcwalsh', 'Slime', '2026-10-27', '', '', '', 'images/mcwalsh/flyers/slime.jpg'),
+('mcwalsh', 'Día de Muertos', '2026-11-02', '6:00 PM', 'McWalsh Classroom', 'CFs Omar & Lety', 'images/mcwalsh/flyers/dia-de-muertos.jpg'),
+('mcwalsh', 'Sweets & Shrinky Dinks!', '2026-11-03', '7:00 - 8:00 PM', 'McWalsh Classroom', '', 'images/mcwalsh/flyers/sweets-and-shrinky-dinks.jpg'),
+('mcwalsh', 'Hot Cocoa', '2026-11-10', '8:00 - 9:00', 'Walsh Classroom', 'CF Varun', 'images/mcwalsh/flyers/hot-cocoa.jpg'),
+('mcwalsh', 'Tie-Dye Social!', '2026-11-17', '7 PM', 'McLaughlin-Walsh Classroom', '', 'images/mcwalsh/flyers/tie-dye-social.jpg'),
+('mcwalsh', 'Root Beer Float Social', '2026-11-18', '7:30 - 8:30 PM', 'McWalsh Classroom', 'CF Priyanka', 'images/mcwalsh/flyers/root-beer-float-social.jpg'),
+('mcwalsh', 'Trees, Treats & The Lorax', '2026-11-18', '9:00 PM', 'McWalsh Classroom', '', 'images/mcwalsh/flyers/trees-treats-and-the-lorax.jpg'),
+('mcwalsh', 'Finals Study Session', '2026-12-01', '7:30 - 8:30 PM', 'McWalsh Classroom', '', 'images/mcwalsh/flyers/finals-study-session.jpg'),
+('mcwalsh', 'Study & Recharge: Finals Edition', '2026-12-04', '7:00 - 8:00 PM', 'Nobili 4th Floor Lounge', 'CF Omar & SF Khushi', 'images/mcwalsh/flyers/study-and-recharge.jpg');
+
 -- Graham Pilgrahamage wing flyers (Sep 30)
 INSERT INTO events (hall_key, title, event_date, event_time, location, hosts, flyer) VALUES
 ('graham', 'Popsicle Party', '2026-09-30', '', 'Wing 1B', 'Jasmine', 'images/graham/flyers/pilgrahamage-1b-jasmine.jpg'),
