@@ -172,7 +172,7 @@
 					<h1>Log in</h1>
 					<form method="post" action="<?php echo $_SERVER['PHP_SELF']; ?>" onsubmit="return checkLogin()">
 						<label for="email">SCU email</label>
-						<input type="email" id="email" name="email" placeholder="name@scu.edu" value="<?php echo show($email); ?>"/>
+						<input type="email" id="email" name="email" placeholder="name@scu.edu" value="<?php echo show($email); ?>" autofocus/>
 						<label for="password">Password</label>
 						<input type="password" id="password" name="password"/>
 						<p class="small"><a href="forgot.php">Forgot password?</a></p>

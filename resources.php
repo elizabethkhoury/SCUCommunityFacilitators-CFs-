@@ -9,8 +9,15 @@
 	$hall = getHall();
 	$reportMessage = "";
 	$reportError = "";
+	# what the person typed, so we can put it back if something goes wrong
+	$whereText = "";
+	$whatText = "";
+	$whenText = "";
 
 	if($_SERVER["REQUEST_METHOD"] == "POST"){
+		$whereText = trim($_POST["where"]);
+		$whatText = trim($_POST["what"]);
+		$whenText = trim($_POST["when"]);
 		$reportHall = clean($_POST["reportHall"]);
 		$where = clean($_POST["where"]);
 		$what = clean($_POST["what"]);
@@ -41,6 +48,10 @@
 
 			$connection->query("INSERT INTO reports (hall_key, location, description, noticed, photo, contact, is_anonymous) VALUES ('$reportHall', '$where', '$what', '$when', '$photo', '$contact', $anonymous)");
 			$reportMessage = "Thanks! Your report was sent to the ".show($halls[$reportHall]["short_name"])." CF team.";
+			# it worked, so empty the form
+			$whereText = "";
+			$whatText = "";
+			$whenText = "";
 		}
 	}
 
@@ -76,7 +87,7 @@
 				<div class="tanBox">
 					<h3>Tips</h3>
 					<ul>
-						<li>Flooding, no power, or anything urgent? Tell the on-duty CF or call Campus Safety at <a href="tel:4085544444">(408) 554-4444</a>.</li>
+						<li>Flooding, no power, or anything urgent? Don't wait for a work order. Tell the on-duty CF right away.</li>
 						<li>Add a photo of the problem if you can.</li>
 						<li>Check your SCU email for updates on your request.</li>
 					</ul>
@@ -107,13 +118,13 @@
 							?>
 						</select>
 						<label for="where">Where did it happen?</label>
-						<input type="text" id="where" name="where" placeholder="e.g. 3rd floor, Wing 3B hallway"/>
+						<input type="text" id="where" name="where" placeholder="e.g. 3rd floor, Wing 3B hallway" value="<?php echo show($whereText); ?>"/>
 						<label for="what">What happened?</label>
-						<textarea id="what" name="what" rows="3" placeholder="e.g. Ceiling tiles were broken in the hallway near the lounge"></textarea>
+						<textarea id="what" name="what" rows="3" placeholder="e.g. Ceiling tiles were broken in the hallway near the lounge"><?php echo show($whatText); ?></textarea>
 						<label for="when">When did you notice it?</label>
-						<input type="text" id="when" name="when" placeholder="e.g. Nov 14, around 11 PM"/>
+						<input type="text" id="when" name="when" placeholder="e.g. Nov 14, around 11 PM" value="<?php echo show($whenText); ?>"/>
 						<label for="photo">Photo (optional, JPG or PNG)</label>
-						<input type="file" id="photo" name="photo"/>
+						<input type="file" id="photo" name="photo" accept=".jpg,.jpeg,.png"/>
 						<p>
 							<input type="checkbox" id="anonymous" name="anonymous" onclick="toggleAnonymous()"/>
 							<label for="anonymous" class="inlineLabel">Report anonymously (your name and email will not be included)</label>

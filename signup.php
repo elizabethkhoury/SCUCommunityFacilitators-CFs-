@@ -16,8 +16,14 @@
 		$pass = $_POST["password"];
 		$hallPicked = clean($_POST["hall"]);
 
-		if(empty($name) || empty($email) || empty($pass) || empty($hallPicked)){
-			$error = "Please fill in every field.";
+		if(empty($name)){
+			$error = "Please enter your name.";
+		}elseif(empty($email)){
+			$error = "Please enter your SCU email.";
+		}elseif(empty($pass)){
+			$error = "Please create a password.";
+		}elseif(empty($hallPicked)){
+			$error = "Please pick your residence hall.";
 		}elseif(!preg_match("/^[a-zA-Z0-9._-]+@scu\.edu$/", $email)){
 			$error = "Please use your @scu.edu email.";
 		}elseif(strlen($pass) < 8){
@@ -72,7 +78,7 @@
 				<div class="box">
 					<form method="post" action="<?php echo $_SERVER['PHP_SELF']; ?>" onsubmit="return checkSignup()">
 						<label for="name">Full name</label>
-						<input type="text" id="name" name="name" placeholder="e.g. Alex Bronco" value="<?php echo show($name); ?>"/>
+						<input type="text" id="name" name="name" placeholder="e.g. Alex Bronco" value="<?php echo show($name); ?>" autofocus/>
 						<label for="email">SCU email</label>
 						<input type="email" id="email" name="email" placeholder="name@scu.edu" value="<?php echo show($email); ?>"/>
 						<label for="password">Create a password</label>

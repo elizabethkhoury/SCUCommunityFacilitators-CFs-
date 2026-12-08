@@ -71,32 +71,32 @@
 					<h1><?php echo $title; ?></h1>
 					<p><?php echo $intro; ?></p>
 					<a class="button" href="meet.php?hall=<?php echo $hall; ?>"><?php echo $meetButton; ?></a>
-					<a class="button outlineButton" href="who.php?hall=<?php echo $hall; ?>">Who do I call?</a>
+					<a class="button outlineButton" href="who.php?hall=<?php echo $hall; ?>">Who Do I Call?</a>
 				</div>
 				<img id="welcomePhoto" src="<?php echo $h["photo"]; ?>" alt="<?php echo show($h["name"]); ?>"/>
 			</div>
 
 			<h2>Quick links</h2>
-			<div class="row">
+			<div class="row" id="quickLinks">
 				<div class="box">
 					<h3>Meet the CFs</h3>
 					<p class="small"><?php echo $meetTile; ?></p>
-					<a href="meet.php?hall=<?php echo $hall; ?>">Go</a>
+					<a href="meet.php?hall=<?php echo $hall; ?>">Meet your CFs</a>
 				</div>
 				<div class="box">
 					<h3>Who Do I Call?</h3>
 					<p class="small">Lockouts, roommate issues, emergencies, and who to contact.</p>
-					<a href="who.php?hall=<?php echo $hall; ?>">Go</a>
+					<a href="who.php?hall=<?php echo $hall; ?>">Find who to call</a>
 				</div>
 				<div class="box">
 					<h3>Events</h3>
 					<p class="small"><?php echo $eventsTile; ?></p>
-					<a href="events.php?hall=<?php echo $hall; ?>">Go</a>
+					<a href="events.php?hall=<?php echo $hall; ?>">See events</a>
 				</div>
 				<div class="box">
 					<h3>Resources</h3>
 					<p class="small">Work orders, campus offices, and helpful links.</p>
-					<a href="resources.php?hall=<?php echo $hall; ?>">Go</a>
+					<a href="resources.php?hall=<?php echo $hall; ?>">See resources</a>
 				</div>
 			</div>
 

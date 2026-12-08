@@ -82,7 +82,7 @@
 					<h1>Welcome, Broncos!</h1>
 					<p>Every residence hall at SCU has a team of Community Facilitators (CFs). Find your hall, meet your CFs, and see what's going on across campus.</p>
 					<a class="button" href="home.php?hall=<?php echo $myHall; ?>">Go to my hall: <?php echo show($mine["short_name"]); ?></a>
-					<a class="button outlineButton" href="who.php?hall=<?php echo $myHall; ?>">Who do I call?</a>
+					<a class="button outlineButton" href="who.php?hall=<?php echo $myHall; ?>">Who Do I Call?</a>
 				</div>
 			</div>
 

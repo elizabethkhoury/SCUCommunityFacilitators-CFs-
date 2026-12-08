@@ -801,6 +801,16 @@ img#loginPhoto{
 	margin-bottom: 20px;
 }
 
+/* home quick links: keep every "Go" link on the same line */
+#quickLinks .box{
+	display: flex;
+	flex-direction: column;
+}
+#quickLinks .box a{
+	margin-top: auto;
+	align-self: flex-start;
+}
+
 /* smaller screens */
 img{
 	max-width: 100%;
