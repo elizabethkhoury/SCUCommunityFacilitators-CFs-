@@ -819,6 +819,25 @@ img{
 	overflow-wrap: break-word;
 }
 
+/* home page events link to their card on the events page */
+.eventLink{
+	display: block;
+	color: inherit;
+	text-decoration: none;
+	font-weight: normal;
+}
+.eventLink:hover b{
+	color: #862633;
+	text-decoration: underline;
+}
+/* outline the card you clicked, and keep it below the menu bar */
+.upcomingCard:target, .pastCard:target, .wingCard:target{
+	outline: 3px solid #862633;
+}
+.upcomingCard, .pastCard, .wingCard{
+	scroll-margin-top: 120px;
+}
+
 /* medium screens (small laptops, tablets) */
 @media (max-width: 1100px){
 	#topBar, .content, footer, #hallBar{

@@ -81,7 +81,7 @@
 					}else{
 						echo "<div class='row' id='upcomingList'>";
 						foreach($upcoming as $e){
-							echo "<div class='box upcomingCard'>";
+							echo "<div class='box upcomingCard' id='event-".$e["id"]."'>";
 							echo flyer($e);
 							echo "<div>";
 							echo "<p class='date'>".when($e)."</p>";
@@ -105,7 +105,7 @@
 					}else{
 						echo "<div id='pastList'>";
 						foreach($past as $e){
-							echo "<div class='box pastCard'>";
+							echo "<div class='box pastCard' id='event-".$e["id"]."'>";
 							echo flyer($e);
 							echo "<div class='eventInfo'>";
 							echo "<p class='date'>".when($e)."</p>";
@@ -126,7 +126,7 @@
 						echo "<h2>Pilgrahamage wing flyers</h2>";
 						echo "<div id='wingList'>";
 						foreach($wings as $e){
-							echo "<div class='wingCard'>";
+							echo "<div class='wingCard' id='event-".$e["id"]."'>";
 							echo flyer($e);
 							echo "<p><b>".show($e["title"])."</b><br/><span class='small'>".when($e)."</span></p>";
 							echo "</div>";

@@ -11,16 +11,18 @@ function safe(text){
 
 // One event (a class, like the Car class from class)
 class HallEvent{
-	constructor(title, date, time, hosts){
+	constructor(title, date, time, hosts, link){
 		this.title = title;
 		this.date = date;
 		this.time = time;
 		this.hosts = hosts;
+		this.link = link;
 	}
 
 	// Makes the HTML for this event
 	toHTML(){
-		let html = "<p><span class='date'>" + safe(this.date) + "</span> &nbsp; <b>" + safe(this.title) + "</b><br/>";
+		// the whole event is a link to its card on the events page
+		let html = "<a class='eventLink' href='" + this.link + "'><p><span class='date'>" + safe(this.date) + "</span> &nbsp; <b>" + safe(this.title) + "</b><br/>";
 		// only show the parts the flyer has
 		let parts = [];
 		if(this.time != ""){
@@ -29,7 +31,7 @@ class HallEvent{
 		if(this.hosts != ""){
 			parts.push("Hosted by " + safe(this.hosts));
 		}
-		html += "<span class='small'>" + parts.join(" &middot; ") + "</span></p>";
+		html += "<span class='small'>" + parts.join(" &middot; ") + "</span></p></a>";
 		return html;
 	}
 }
@@ -55,7 +57,8 @@ function loadRecent(hall){
 			let html = "";
 			for(let i = 0; i < data.events.length; i++){
 				const e = data.events[i];
-				const ev = new HallEvent(e.title, e.date, e.time, e.hosts);
+				const link = "events.php?hall=" + hall + "#event-" + e.id;
+				const ev = new HallEvent(e.title, e.date, e.time, e.hosts, link);
 				html += ev.toHTML();
 				if(i < data.events.length - 1){
 					html += "<hr/>";
