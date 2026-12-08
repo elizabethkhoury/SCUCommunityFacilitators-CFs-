@@ -79,7 +79,7 @@
 						<li>Lights not working</li>
 					</ul>
 					<p class="small">Someone damaged the hall? <a href="resources.php?hall=<?php echo $hall; ?>#report">Report it here</a> (you can stay anonymous).</p>
-					<a class="button outlineButton" href="https://scu.starrezhousing.com/StarRezPortalX/Login" target="_blank">SCU Housing portal &#8599;</a>
+					<a class="button outlineButton" href="https://scu.starrezhousing.com/StarRezPortalX/Login" target="_blank">SCU Housing portal</a>
 				</div>
 			</div>
 

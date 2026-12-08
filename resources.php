@@ -81,7 +81,7 @@
 						<li>Click "Submit Work Order."</li>
 						<li>Describe what's wrong and submit it.</li>
 					</ol>
-					<a class="button" href="https://scu.starrezhousing.com/StarRezPortalX/Login" target="_blank">Go to SCU Housing portal &#8599;</a>
+					<a class="button" href="https://scu.starrezhousing.com/StarRezPortalX/Login" target="_blank">Go to SCU Housing portal</a>
 					<p class="small">Questions about a request? Housing Office: <a href="tel:4085544900">(408) 554-4900</a> or housing@scu.edu</p>
 				</div>
 				<div class="tanBox">
@@ -160,8 +160,8 @@
 			<div class="row">
 				<?php
 					resourceTile("Housing Office", "Room changes, housing forms, and move-in/out.", "<a href='tel:4085544900'>(408) 554-4900</a>");
-					resourceTile("Dining", "Hours, menus, and meal plan info.", "<a href='https://www.scu.edu/auxiliary-services/dining-services/' target='_blank'>Visit site &#8599;</a>");
-					resourceTile("Mail &amp; Packages", "Where to pick up mail and package hours.", "<a href='https://university-operations.scu.edu/uss/mailing-services/' target='_blank'>Visit site &#8599;</a>");
+					resourceTile("Dining", "Hours, menus, and meal plan info.", "<a href='https://www.scu.edu/auxiliary-services/dining-services/' target='_blank'>Visit site</a>");
+					resourceTile("Mail &amp; Packages", "Where to pick up mail and package hours.", "<a href='https://university-operations.scu.edu/uss/mailing-services/' target='_blank'>Visit site</a>");
 				?>
 			</div>
 		</div>

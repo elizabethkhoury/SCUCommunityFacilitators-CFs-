@@ -114,7 +114,7 @@
 						<p class="small"> Open the menu (three lines) in the upper-left, then click "Submit Work Order."</p>
 					</p>
 					<p>Urgent? Tell the on-duty <?php echo $staff; ?> or call Campus Safety at <a href="tel:4085544444">(408) 554-4444</a>.</p>
-					<a class="button" href="https://scu.starrezhousing.com/StarRezPortalX/Login" target="_blank">Submit a work order &#8599;</a>
+					<a class="button" href="https://scu.starrezhousing.com/StarRezPortalX/Login" target="_blank">Submit a work order</a>
 				</div>
 			</div>
 		</div>

@@ -102,7 +102,7 @@
 							<li>Click the menu (three lines) in the upper-left</li>
 							<li>Click "Submit Work Order"</li>
 						</ol>
-						<a href="https://scu.starrezhousing.com/StarRezPortalX/Login" target="_blank">SCU Housing portal &#8599;</a>
+						<a href="https://scu.starrezhousing.com/StarRezPortalX/Login" target="_blank">SCU Housing portal</a>
 						<hr/>
 						<h3>Who do I call?</h3>
 						<p>Not sure who to contact? <a href="who.php?hall=<?php echo $hall; ?>">See the full list</a>.</p>
