@@ -8,11 +8,17 @@
 	$myHall = $_SESSION["hall"];
 	$mine = $halls[$myHall];
 
-	# Next event in your hall (the events table may not be installed yet).
+	# Next event in your hall: today or later, soonest first
 	$next = null;
-	$safeHall = $connection->real_escape_string($myHall);
-	
-	$next = null;
+	$safeHall = clean($myHall);
+	try{
+		$result = $connection->query("SELECT * FROM events WHERE hall_key = '$safeHall' AND event_date >= CURDATE() ORDER BY event_date ASC LIMIT 1");
+		if($result->num_rows == 1){
+			$next = $result->fetch_assoc();
+		}
+	}catch(mysqli_sql_exception $e){
+		$next = null; # the events table isn't set up yet
+	}
 
 	# Every building gets a card. Campisi and Sanfilippo share one community, and so do McLaughlin-Walsh and Nobili.
 	$buildings = array(
@@ -98,7 +104,7 @@
 						<p class="nextLabel">NEXT IN <?php echo strtoupper(show($mine["short_name"])); ?></p>
 						<?php if($next != null){ ?>
 							<p><b><?php echo show($next["title"]); ?></b></p>
-							<p class="small"><?php echo show($next["event_date"]); ?> &middot; <?php echo show($next["event_time"] ?? ""); ?> &middot; <?php echo show($next["place"] ?? ""); ?></p>
+							<p class="small"><?php echo date("l, M j", strtotime($next["event_date"])); ?> &middot; <?php echo show($next["event_time"]); ?> &middot; <?php echo show($next["location"]); ?></p>
 						<?php }else{ ?>
 							<p><b>No upcoming events</b></p>
 						<?php } ?>
