@@ -103,7 +103,7 @@
 
 			<div class="row">
 				<div class="box">
-					<h2>Recent &amp; upcoming in <?php echo $short; ?></h2>
+					<h2>Upcoming in <?php echo $short; ?></h2>
 					<!-- scripts/home.js fills this in with the events from events_json.php -->
 					<div id="recentList"><p class="small">Loading events...</p></div>
 					<p><a href="events.php?hall=<?php echo $hall; ?>">See all events</a></p>

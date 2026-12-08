@@ -6,10 +6,10 @@
 
 	$hall = clean($_GET["hall"] ?? "");
 
-	# recent=1 means only recent and upcoming events (used on the home page)
-	if(isset($_GET["recent"])){
+	# upcoming=1 means only today and later, soonest first (used on the home page)
+	if(isset($_GET["upcoming"])){
 		$query = "SELECT * FROM events WHERE hall_key = '$hall'
-			AND event_date >= DATE_SUB(CURDATE(), INTERVAL 14 DAY)
+			AND event_date >= CURDATE()
 			ORDER BY event_date ASC LIMIT 5";
 	}else{
 		$query = "SELECT * FROM events WHERE hall_key = '$hall' ORDER BY event_date ASC";

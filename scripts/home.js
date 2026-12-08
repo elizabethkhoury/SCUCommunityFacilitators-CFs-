@@ -1,4 +1,4 @@
-// Amita: shows "Recent & upcoming" on a hall's home page.
+// Amita: shows "Upcoming" events on a hall's home page.
 // It asks events_json.php for the events. fetch() gives back a Promise,
 // so .then() runs when the answer comes back and .catch() runs if something goes wrong.
 
@@ -39,7 +39,7 @@ class HallEvent{
 function loadRecent(hall){
 	const list = document.getElementById("recentList");
 
-	fetch("events_json.php?hall=" + hall + "&recent=1")
+	fetch("events_json.php?hall=" + hall + "&upcoming=1")
 		.then(function(response){
 			if(!response.ok){
 				throw "The events page didn't answer.";
@@ -50,7 +50,7 @@ function loadRecent(hall){
 			const data = JSON.parse(text); // turns the JSON text into a JavaScript object
 
 			if(data.events.length == 0){
-				list.innerHTML = "<p class='small'>Events coming soon.</p>";
+				list.innerHTML = "<p class='small'>No upcoming events right now. Check back soon!</p>";
 				return;
 			}
 
