@@ -4,6 +4,8 @@
 function checkEvent(){
 	const title = document.getElementById("title").value.trim();
 	const date = document.getElementById("event_date").value;
+	const time = document.getElementById("event_time").value.trim();
+	const place = document.getElementById("location").value.trim();
 	const flyer = document.getElementById("flyer");
 	const message = document.getElementById("formError");
 
@@ -15,6 +17,14 @@ function checkEvent(){
 	}
 	if(date == ""){
 		message.innerHTML = "Please pick a date.";
+		return false;
+	}
+	if(time == ""){
+		message.innerHTML = "Please enter a time.";
+		return false;
+	}
+	if(place == ""){
+		message.innerHTML = "Please enter a location.";
 		return false;
 	}
 	if(flyer.files.length > 0){

@@ -58,6 +58,12 @@
 		if(!preg_match("/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/", $date)){
 			$errors[] = "Please pick a date.";
 		}
+		if($time == ""){
+			$errors[] = "Please enter a time.";
+		}
+		if($location == ""){
+			$errors[] = "Please enter a location.";
+		}
 
 		try{
 			# When editing, keep the old flyer unless a new one is uploaded
@@ -149,6 +155,7 @@
 			.manageTable th, .manageTable td { text-align: left; padding: 8px; border-bottom: 1px solid #ddd; }
 			.manageTable form { display: inline; }
 			.errorText { color: #a00; }
+			.req { color: #a00; }
 			.doneText { color: #060; font-weight: bold; }
 		</style>
 		<div class="content">
@@ -173,16 +180,18 @@
 				<form class="manageForm" method="post" action="manage.php?hall=<?php echo $hall; ?>" enctype="multipart/form-data" onsubmit="return checkEvent()">
 					<input type="hidden" name="id" value="<?php echo (int)$f["id"]; ?>"/>
 
-					<label for="title">Title</label>
+					<p class="small"><span class="req">*</span> Required</p>
+
+					<label for="title">Title <span class="req">*</span></label>
 					<input type="text" id="title" name="title" value="<?php echo show($f["title"]); ?>"/>
 
-					<label for="event_date">Date</label>
+					<label for="event_date">Date <span class="req">*</span></label>
 					<input type="date" id="event_date" name="event_date" value="<?php echo show($f["event_date"]); ?>"/>
 
-					<label for="event_time">Time (optional)</label>
+					<label for="event_time">Time <span class="req">*</span></label>
 					<input type="text" id="event_time" name="event_time" placeholder="7:00 PM" value="<?php echo show($f["event_time"]); ?>"/>
 
-					<label for="location">Location (optional)</label>
+					<label for="location">Location <span class="req">*</span></label>
 					<input type="text" id="location" name="location" value="<?php echo show($f["location"]); ?>"/>
 
 					<label for="hosts">Hosted by (optional)</label>
