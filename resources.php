@@ -47,7 +47,7 @@
 			}
 
 			$connection->query("INSERT INTO reports (hall_key, location, description, noticed, photo, contact, is_anonymous) VALUES ('$reportHall', '$where', '$what', '$when', '$photo', '$contact', $anonymous)");
-			$reportMessage = "Thanks! Your report was sent to the ".show($halls[$reportHall]["short_name"])." CF team.";
+			$reportMessage = "Thanks! Your report was sent to the ".show($halls[$reportHall]["short_name"])." ".staffWord($reportHall)." team.";
 			# it worked, so empty the form
 			$whereText = "";
 			$whatText = "";
@@ -87,7 +87,7 @@
 				<div class="tanBox">
 					<h3>Tips</h3>
 					<ul>
-						<li>Flooding, no power, or anything urgent? Don't wait for a work order. Tell the on-duty CF right away.</li>
+						<li>Flooding, no power, or anything urgent? Don't wait for a work order. Tell the on-duty <?php echo staffWord($hall); ?> right away.</li>
 						<li>Add a photo of the problem if you can.</li>
 						<li>Check your SCU email for updates on your request.</li>
 					</ul>
@@ -141,7 +141,7 @@
 				<div class="tanBox">
 					<h3>Good to know</h3>
 					<ul>
-						<li>Reports go to your hall's CF team.</li>
+						<li>Reports go to your hall's <?php echo staffWord($hall); ?> team.</li>
 						<li>Anonymous reports don't include your name or email.</li>
 						<li>Happening right now, or someone could get hurt? Call Campus Safety at <a href="tel:4085544444">(408) 554-4444</a>.</li>
 						<li>Just need something fixed? Submit a work order instead (steps above).</li>
