@@ -25,7 +25,8 @@
 		array("name" => "Swig", "hall" => "swig", "photo" => "images/swig/swig-hall.jpg"),
 		array("name" => "Dunne", "hall" => "dunne", "photo" => "images/dunne/dunne-hall.jpg"),
 		array("name" => "McLaughlin-Walsh", "hall" => "mcwalsh", "photo" => "images/mcwalsh/mclaughlin-walsh-hall.jpg"),
-		array("name" => "Nobili", "hall" => "mcwalsh", "photo" => "images/mcwalsh/nobili-hall.jpg")
+		array("name" => "Nobili", "hall" => "mcwalsh", "photo" => "images/mcwalsh/nobili-hall.jpg"),
+		array("name" => "Villas", "hall" => "villas", "photo" => "images/villas/villas-hall.jpg")
 	);
 
 	$pageTitle = "All Halls";

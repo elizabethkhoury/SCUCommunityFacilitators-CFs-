@@ -7,6 +7,7 @@
 
 	$hall = getHall();
 	$h = $halls[$hall];
+	$staff = staffWord($hall); # CF, or NR for the Villas
 
 	$pageTitle = "Who Do I Call?";
 	$active = "who";
@@ -14,7 +15,7 @@
 ?>
 		<div class="content">
 			<h1>Who Do I Call?</h1>
-			<p class="subtitle">Find what's going on below. If you're not sure, ask any CF and we'll help you figure it out.</p>
+			<p class="subtitle">Find what's going on below. If you're not sure, ask any <?php echo $staff; ?> and we'll help you figure it out.</p>
 
 			<div class="row">
 				<div class="box callBox emergency">
@@ -31,7 +32,7 @@
 				</div>
 				<div class="box callBox">
 					<p class="label">2 &middot; URGENT, BUT NOT AN EMERGENCY</p>
-					<h2>Call the on-duty CF</h2>
+					<h2>Call the on-duty <?php echo $staff; ?></h2>
 					<p class="how">Duty phone: <?php if($h["duty_phone"] != ""){ echo phoneLink($h["duty_phone"]); }else{ echo "coming soon"; } ?></p>
 					<p class="small">
 						<?php
@@ -55,7 +56,7 @@
 			<div class="row">
 				<div class="box callBox">
 					<p class="label">3 &middot; EVERYDAY STUFF</p>
-					<h2>Talk to your CF</h2>
+					<h2>Talk to your <?php echo $staff; ?></h2>
 					<p class="how">Stop by their room or send a message</p>
 					<hr/>
 					<p class="label">For things like:</p>
@@ -64,7 +65,7 @@
 						<li>Questions about the hall</li>
 						<li>Not sure who to ask</li>
 					</ul>
-					<a class="button outlineButton" href="meet.php?hall=<?php echo $hall; ?>">Find your CF</a>
+					<a class="button outlineButton" href="meet.php?hall=<?php echo $hall; ?>">Find your <?php echo $staff; ?></a>
 				</div>
 				<div class="box callBox">
 					<p class="label">4 &middot; SOMETHING IS BROKEN</p>

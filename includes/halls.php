@@ -20,6 +20,21 @@
 		return $_SESSION["hall"];
 	}
 
+	# the Villas have NRs (Neighborhood Representatives), every other hall has CFs
+	function staffWord($hallKey){
+		if($hallKey == "villas"){
+			return "NR";
+		}
+		return "CF";
+	}
+
+	function staffTitle($hallKey){
+		if($hallKey == "villas"){
+			return "Neighborhood Representative";
+		}
+		return "Community Facilitator";
+	}
+
 	# show the value, or "coming soon" if it's blank
 	function orSoon($value){
 		if($value == ""){

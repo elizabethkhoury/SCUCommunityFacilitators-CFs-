@@ -7,6 +7,7 @@
 
 	$hall = getHall();
 	$h = $halls[$hall];
+	$staff = staffWord($hall); # CF, or NR for the Villas
 
 	# get this hall's CFs
 	$cfs = array();
@@ -25,6 +26,7 @@
 
 	# show one CF card, use their first letter if there's no photo
 	function cfCard($cf){
+		global $hall;
 		echo "<div class='box cfCard'>";
 		if($cf["photo"] != ""){
 			echo "<img src='".$cf["photo"]."' alt='Photo of ".show($cf["name"])."'/>";
@@ -37,7 +39,7 @@
 			echo "<p class='info'>".show($cf["major"])."</p>";
 			echo "<p>".show($cf["about"])."</p>";
 		}else{
-			echo "<p class='info'>Community Facilitator</p>";
+			echo "<p class='info'>".staffTitle($hall)."</p>";
 			if($cf["about"] != ""){
 				echo "<p>".show($cf["about"])."</p>";
 			}
@@ -48,7 +50,7 @@
 		echo "</div>";
 	}
 
-	$pageTitle = "Meet the CFs";
+	$pageTitle = "Meet the ".$staff."s";
 	$active = "meet";
 	include "includes/header.php";
 ?>
@@ -57,8 +59,8 @@
 			<!-- CFs grouped by floor -->
 			<div id="meetTop">
 				<div id="meetIntro">
-					<h1>Meet the CFs</h1>
-					<p class="subtitle">Meet the <?php echo count($cfs); ?> CFs of <?php echo show($h["name"]); ?>, sorted by floor. They are here to help!</p>
+					<h1>Meet the <?php echo $staff; ?>s</h1>
+					<p class="subtitle">Meet the <?php echo count($cfs)." ".$staff; ?>s of <?php echo show($h["name"]); ?>, sorted by floor. They are here to help!</p>
 					<label for="floorSelect"><b>Floor:</b></label>
 					<select id="floorSelect" onchange="showFloor()">
 						<option value="all">All floors</option>
@@ -109,8 +111,8 @@
 						<p><?php echo orSoon($h["desk_hours"]); ?></p>
 					</div>
 					<div class="box redBorder">
-						<h3>Need a CF right now?</h3>
-						<p class="small">Call the on-duty CF phone:</p>
+						<h3>Need a<?php if($staff == "NR"){ echo "n"; } ?> <?php echo $staff; ?> right now?</h3>
+						<p class="small">Call the on-duty <?php echo $staff; ?> phone:</p>
 						<p class="phone"><?php if($h["duty_phone"] != ""){ echo phoneLink($h["duty_phone"]); }else{ echo orSoon(""); } ?></p>
 						<hr/>
 						<h3>On-duty hours</h3>
@@ -120,16 +122,18 @@
 			</div>
 		<?php }else{ ?>
 			<!-- no floors yet, show all CFs -->
-			<h1>Meet the CFs</h1>
+			<h1>Meet the <?php echo $staff; ?>s</h1>
 			<?php
-				if(count($cfs) > 0 && $cfs[0]["photo"] != ""){
-					echo "<p class='subtitle'>Meet the ".count($cfs)." CFs of ".show($h["name"]).", listed by floor. They are here to help!</p>";
+				if(count($cfs) == 0){
+					echo "<p class='subtitle'>The ".staffTitle($hall)."s of ".show($h["name"])." are coming soon.</p>";
+				}elseif($cfs[0]["photo"] != ""){
+					echo "<p class='subtitle'>Meet the ".count($cfs)." ".$staff."s of ".show($h["name"]).", listed by floor. They are here to help!</p>";
 				}else{
-					echo "<p class='subtitle'>The ".count($cfs)." Community Facilitators of ".show($h["name"]).". Photos and details coming soon.</p>";
+					echo "<p class='subtitle'>The ".count($cfs)." ".staffTitle($hall)."s of ".show($h["name"]).". Photos and details coming soon.</p>";
 				}
 				if($h["duty_phone"] != ""){
 					echo "<div class='tanBox' id='dutyBox'>";
-					echo "<h3>Need the on-duty CF in ".show($h["short_name"])."?</h3>";
+					echo "<h3>Need the on-duty ".$staff." in ".show($h["short_name"])."?</h3>";
 					echo "<p>Call the ".show($h["short_name"])." duty phone: ".phoneLink($h["duty_phone"])."</p>";
 					echo "</div>";
 				}

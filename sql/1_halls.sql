@@ -25,4 +25,5 @@ INSERT INTO halls (hall_key, name, short_name, photo, duty_phone, duty_hours, de
 ('casa', 'Casa Italiana', 'Casa Italiana', 'images/casa/casa-italiana-hall.jpg', '', '', '', 50),
 ('swig', 'Swig Residence Hall', 'Swig', 'images/swig/swig-hall.jpg', '(408) 595-1410', '', '', 60),
 ('dunne', 'Dunne Residence Hall', 'Dunne', 'images/dunne/dunne-hall.jpg', '', '', '', 70),
-('mcwalsh', 'McLaughlin-Walsh & Nobili', 'McLaughlin-Walsh & Nobili', 'images/mcwalsh/mclaughlin-walsh-hall.jpg', '', '', '', 80);
+('mcwalsh', 'McLaughlin-Walsh & Nobili', 'McLaughlin-Walsh & Nobili', 'images/mcwalsh/mclaughlin-walsh-hall.jpg', '', '', '', 80),
+('villas', 'University Villas', 'Villas', 'images/villas/villas-hall.jpg', '', '', '', 90);

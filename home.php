@@ -8,21 +8,22 @@
 	$hall = getHall();
 	$h = $halls[$hall];
 	$short = show($h["short_name"]);
+	$staff = staffWord($hall); # CF, or NR for the Villas
 
 	# Your own hall says "your", other halls say "the"
 	if(isMyHall($hall)){
 		# "Welcome back" unless they just made their account
 		$welcome = empty($_SESSION["is_new"]) ? "Welcome back" : "Welcome";
 		$title = "$welcome to $short Hall!";
-		$intro = "This is the one place to find your CFs, get help, and see what's going on in your hall.";
-		$meetButton = "Meet your CFs";
-		$meetTile = "See who your CFs are and how to reach them.";
+		$intro = "This is the one place to find your {$staff}s, get help, and see what's going on in your hall.";
+		$meetButton = "Meet your {$staff}s";
+		$meetTile = "See who your {$staff}s are and how to reach them.";
 		$eventsTile = "What's happening in your hall this week.";
 	}else{
 		$title = "Welcome to $short!";
-		$intro = "This is the one place to find the $short CFs, get help, and see what's going on in the hall.";
-		$meetButton = "Meet the CFs";
-		$meetTile = "See who the CFs are and how to reach them.";
+		$intro = "This is the one place to find the $short {$staff}s, get help, and see what's going on in the hall.";
+		$meetButton = "Meet the {$staff}s";
+		$meetTile = "See who the {$staff}s are and how to reach them.";
 		$eventsTile = "What's happening in $short this week.";
 	}
 
@@ -79,9 +80,9 @@
 			<h2>Quick links</h2>
 			<div class="row" id="quickLinks">
 				<div class="box">
-					<h3>Meet the CFs</h3>
+					<h3>Meet the <?php echo $staff; ?>s</h3>
 					<p class="small"><?php echo $meetTile; ?></p>
-					<a href="meet.php?hall=<?php echo $hall; ?>">Meet your CFs</a>
+					<a href="meet.php?hall=<?php echo $hall; ?>"><?php echo $meetButton; ?></a>
 				</div>
 				<div class="box">
 					<h3>Who Do I Call?</h3>
@@ -112,7 +113,7 @@
 					<p>Leaky sink, broken blinds, no heat? Submit a work order in the SCU Housing portal
 						<p class="small"> Open the menu (three lines) in the upper-left, then click "Submit Work Order."</p>
 					</p>
-					<p>Urgent? Tell the on-duty CF or call Campus Safety at <a href="tel:4085544444">(408) 554-4444</a>.</p>
+					<p>Urgent? Tell the on-duty <?php echo $staff; ?> or call Campus Safety at <a href="tel:4085544444">(408) 554-4444</a>.</p>
 					<a class="button" href="https://scu.starrezhousing.com/StarRezPortalX/Login" target="_blank">Submit a work order &#8599;</a>
 				</div>
 			</div>

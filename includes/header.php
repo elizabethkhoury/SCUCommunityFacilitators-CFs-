@@ -52,7 +52,7 @@
 					<?php
 						navLink("all-halls.php", "All Halls", "all");
 						navLink("home.php?hall=$navHall", "Home", "home");
-						navLink("meet.php?hall=$navHall", "Meet the CFs", "meet");
+						navLink("meet.php?hall=$navHall", "Meet the ".staffWord($navHall)."s", "meet");
 						navLink("leadership.php?hall=$navHall", "Leadership", "leadership");
 						navLink("who.php?hall=$navHall", "Who Do I Call?", "who");
 						navLink("events.php?hall=$navHall", "Events", "events");
