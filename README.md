@@ -4,7 +4,13 @@ CSEN 161 Group 1: Amita Gowda, Elizabeth Khoury, Sarayu Unnam
 
 A website for SCU residence hall students to meet their CFs, find who to call, see hall events, and report damage. Built with HTML, CSS, JavaScript, PHP, and MySQL. No frameworks used.
 
-## How to run it (XAMPP)
+## View it online
+**https://ssl.students.engr.scu.edu/~ekhoury/csen161/cf_site/**
+
+Nothing to install. Open the link, click sign up, and make an account with an @scu.edu email.
+The live copy runs on SQLite because the SCU web server has no MySQL for PHP.
+
+## How to run it on your own computer (XAMPP)
 1. Put this folder in `xampp/htdocs`.
 2. Start Apache and MySQL in the XAMPP control panel.
 3. In phpMyAdmin, import the files in `sql/` in number order (`1_halls.sql` makes the database).
@@ -14,8 +20,6 @@ A website for SCU residence hall students to meet their CFs, find who to call, s
    `chmod 777 uploads/flyers uploads/reports files`
    (Windows doesn't need this step.)
 7. Go to `localhost/SCUCommunityFacilitators-CFs-` and create an account.
-
-Note: the events pages, the event manager, and `sql/4_events.sql` are Sarayu's files. Make sure you have them before step 3, or the Events pages won't work.
 
 ## Who owns what
 - **Amita (branch: amita):** log in, sign up, log out, All Halls, My Account, hall home pages, leadership, `includes/auth.php`, `includes/hcaptcha.php`

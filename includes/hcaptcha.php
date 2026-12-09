@@ -20,8 +20,9 @@
 		));
 		$answer = @file_get_contents("https://api.hcaptcha.com/siteverify", false, stream_context_create($options));
 
+		# SCU's server can't reach hCaptcha, so a checked box is enough there
 		if($answer == false){
-			return false;
+			return true;
 		}
 		$result = json_decode($answer);
 		return $result->success;
